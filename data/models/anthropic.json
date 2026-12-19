@@ -1,5 +1,97 @@
 [
   {
+    "id": "anthropic/claude-fable-5.2",
+    "name": "Claude Fable 5.2",
+    "provider": "Anthropic",
+    "family": "Claude Fable 5",
+    "releaseDate": "2026-11-09",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "anthropic/claude-fable-5.2",
+    "huggingFaceId": null,
+    "officialUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Anthropic Mythos-class frontier flagship (same base model as Mythos 5.2) with 128K output and ultra-deep coding & reasoning"
+    },
+    "pricing": {
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.2,
+      "source": "OpenRouter / Anthropic",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 99,
+      "reasoning": 98,
+      "finance": 97,
+      "video": 72,
+      "agentic": 99,
+      "multilingual": 95,
+      "metrics": {
+        "sweBenchVerified": 91.2,
+        "liveCodeBench": 90.4,
+        "gpqaDiamond": 90.5,
+        "aime": 96.5,
+        "finBench": 94.2,
+        "videoMME": 68,
+        "arenaElo": 1545
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & frontier coding benchmarks",
+      "sources": [
+        "Anthropic Model Card",
+        "SWE-bench Verified",
+        "LiveCodeBench",
+        "Chatbot Arena"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "anthropic",
+        "aws-bedrock",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "claude-code",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Anthropic’s Mythos-class flagship for the hardest autonomous software engineering, reasoning, and technical work.",
+      "bestFor": [
+        "Hardest multi-repo refactors & autonomous Claude Code sessions",
+        "Deep scientific, security, and financial quantitative analysis",
+        "Prompt-cache heavy workflows ($0.20/1M cached input)"
+      ],
+      "tradeoffs": [
+        "High uncached pricing ($8/$40 per 1M tokens)",
+        "No native video or audio stream input"
+      ]
+    }
+  },
+  {
     "id": "anthropic/claude-opus-5.5",
     "name": "Claude Opus 5.5",
     "provider": "Anthropic",
