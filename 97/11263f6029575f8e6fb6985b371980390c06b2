@@ -1,0 +1,107 @@
+.github/workflows/deploy.yml
+  s_ccad146c036b18::t_1f04198b998431 1-63
+.gitignore
+  s_ccad146c036b18::t_d818bfd23b5d12 1-5
+CONTRIBUTING.md
+  s_ccad146c036b18::t_16a480eae1a646 1-31
+LICENSE
+  s_ccad146c036b18::t_fdfee2b7bc319b 1-21
+README.md
+  s_ccad146c036b18::t_e087bf2d8fb5c3 1-53
+data/hardware/profiles.json
+  s_ccad146c036b18::t_bed2594de8968d 1-146
+data/harnesses.json
+  s_ccad146c036b18::t_52c8a0562f0075 1-16
+data/models/anthropic.json
+  s_ccad146c036b18::t_c6f458067fa8c0 1-272
+data/models/deepseek.json
+  s_ccad146c036b18::t_8cb30631863547 1-219
+data/models/google.json
+  s_ccad146c036b18::t_e5785f4345bde0 1-475
+data/models/meta.json
+  s_ccad146c036b18::t_eedb7119446546 1-320
+data/models/minimax.json
+  s_ccad146c036b18::t_7c3b288156e85d 1-188
+data/models/mistral.json
+  s_ccad146c036b18::t_f76ee5b667bc1e 1-310
+data/models/moonshot.json
+  s_ccad146c036b18::t_5943e2bf034698 1-211
+data/models/nvidia.json
+  s_ccad146c036b18::t_5efd6b8b482f16 1-205
+data/models/openai.json
+  s_ccad146c036b18::t_f6ddb5c6e2f348 1-483
+data/models/qwen.json
+  s_ccad146c036b18::t_6c3b59cf4462af 1-306
+data/models/xai.json
+  s_ccad146c036b18::t_d59bf047dde2fa 1-90
+data/models/z-ai.json
+  s_ccad146c036b18::t_cab9abe04dbf32 1-212
+data/providers.json
+  s_ccad146c036b18::t_ce47c43c7513f3 1-22
+data/schema/model.schema.json
+  s_ccad146c036b18::t_501adfeb5ce437 1-151
+index.html
+  s_ccad146c036b18::t_821fe96f13eeb7 1-23
+package-lock.json
+  s_ccad146c036b18::t_348cc6c393973b 1-1867
+package.json
+  s_ccad146c036b18::t_7317e5d73e014c 1-32
+public/favicon.svg
+  s_ccad146c036b18::t_4039214d980dfd 1-6
+scripts/sync-metadata.mjs
+  s_ccad146c036b18::t_ec2833a7dd1785 1-84
+scripts/validate-db.mjs
+  s_ccad146c036b18::t_e7a01b81dd7db1 1-106
+src/App.tsx
+  s_ccad146c036b18::t_ac727c27d27210 1-218
+src/components/CompareModal.tsx
+  s_ccad146c036b18::t_0ebc091ba616af 1-126
+src/components/FilterBar.tsx
+  s_ccad146c036b18::t_4bc39c0b1a11e3 1-181
+src/components/Header.tsx
+  s_ccad146c036b18::t_af15acea21d393 1-79
+src/components/ModelDetailModal.tsx
+  s_ccad146c036b18::t_3d374335b045d7 1-787
+src/components/ModelTable.tsx
+  s_ccad146c036b18::t_d52a2a881eb758 1-314
+src/i18n/index.tsx
+  s_ccad146c036b18::t_15542fffac4faf 1-58
+src/i18n/locales/en.json
+  s_ccad146c036b18::t_80e1b426d052d9 1-99
+src/i18n/locales/tr.json
+  s_ccad146c036b18::t_94266b9f3f178a 1-99
+src/index.css
+  s_ccad146c036b18::t_00a52e9f02b227 1-23
+src/lib/hardwareEngine.ts
+  s_ccad146c036b18::t_9e27d3435fac0d 1-146
+src/lib/scoring.ts
+  s_ccad146c036b18::t_392b9f1510296e 1-76
+src/main.tsx
+  s_ccad146c036b18::t_5965a11f48fcff 1-10
+src/types.ts
+  s_ccad146c036b18::t_367967976d385d 1-132
+src/vite-env.d.ts
+  s_ccad146c036b18::t_435dba506a7b38 1
+tsconfig.json
+  s_ccad146c036b18::t_5c47a76b597359 1-20
+tsconfig.tsbuildinfo
+  s_ccad146c036b18::t_42cc3313f852c3 1
+vite.config.ts
+  s_ccad146c036b18::t_cdec7dbeb64abd 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9711263f6029575f8e6fb6985b371980390c06b2",
+  "prompts": {},
+  "sessions": {
+    "s_ccad146c036b18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28da8-1750-7612-a318-963c93602218",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Pişkin <mesutpiskin@outlook.com>"
+    }
+  }
+}
