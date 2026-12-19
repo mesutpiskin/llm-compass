@@ -148,8 +148,8 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 403520,
-      "likes": 10636,
+      "downloads": 423983,
+      "likes": 10674,
       "safetensorsSizeGB": 113.6,
       "detectedLicense": "apache-2.0",
       "syncedAt": "2026-12-19"
@@ -256,7 +256,7 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 374232,
+      "downloads": 373530,
       "likes": 1772,
       "safetensorsSizeGB": 159.4,
       "detectedLicense": "apache-2.0",

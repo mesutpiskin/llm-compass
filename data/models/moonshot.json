@@ -61,8 +61,8 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 177173,
-      "likes": 2403,
+      "downloads": 181506,
+      "likes": 2407,
       "safetensorsSizeGB": 1561.4,
       "detectedLicense": "other",
       "syncedAt": "2026-12-19"
@@ -102,6 +102,107 @@
       "tradeoffs": [
         "High output token ratio ($8.10/1M)",
         "Cluster-only self-hosting"
+      ]
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k3",
+    "name": "Kimi K3",
+    "provider": "MoonshotAI",
+    "family": "Kimi K3",
+    "releaseDate": "2026-07-16",
+    "openWeight": true,
+    "license": "Modified MIT",
+    "status": "active",
+    "openRouterId": "moonshotai/kimi-k3",
+    "huggingFaceId": "moonshotai/Kimi-K3",
+    "officialUrl": "https://huggingface.co/moonshotai/Kimi-K3",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 2780,
+      "activeParamsB": 48,
+      "defaultPrecision": "FP4",
+      "kvCacheFactor": 0.35,
+      "notes": "2.78T-parameter ultra-sparse multimodal MoE with native video & 1M context"
+    },
+    "pricing": {
+      "inputPer1M": 0.192,
+      "outputPer1M": 15.9,
+      "cachedInputPer1M": 0.182,
+      "source": "OpenRouter / Moonshot",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 92,
+      "reasoning": 93,
+      "finance": 91,
+      "video": 88,
+      "agentic": 93,
+      "multilingual": 91,
+      "metrics": {
+        "sweBenchVerified": 82,
+        "liveCodeBench": 84.8,
+        "gpqaDiamond": 85.2,
+        "aime": 93,
+        "finBench": 88.5,
+        "videoMME": 83,
+        "arenaElo": 1498
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Moonshot AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 349771,
+      "likes": 11908,
+      "safetensorsSizeGB": 1561,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "IQ4_XS",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 16",
+      "ggufNote": "2.78T total params (~1.56TB safetensors) — multi-node datacenter cluster required."
+    },
+    "ecosystem": {
+      "providers": [
+        "moonshot",
+        "openrouter",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Massive 2.78T open-weight multimodal MoE with ultra-low $0.19/1M input pricing.",
+      "bestFor": [
+        "Heavy input digestion with short answers",
+        "Frontier open-weight research"
+      ],
+      "tradeoffs": [
+        "High output cost ($15.90/1M) compared to Kimi K3.1 Pro ($8.10/1M)"
       ]
     }
   },
@@ -166,7 +267,7 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 76003,
+      "downloads": 74210,
       "likes": 1419,
       "safetensorsSizeGB": 595.2,
       "detectedLicense": "other",
@@ -205,6 +306,211 @@
       ],
       "tradeoffs": [
         "262K context smaller than 1M peers"
+      ]
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k2.6",
+    "name": "Kimi K2.6",
+    "provider": "MoonshotAI",
+    "family": "Kimi K2",
+    "releaseDate": "2026-04-20",
+    "openWeight": true,
+    "license": "Modified MIT",
+    "status": "active",
+    "openRouterId": "moonshotai/kimi-k2.6",
+    "huggingFaceId": "moonshotai/Kimi-K2.6",
+    "officialUrl": "https://huggingface.co/moonshotai/Kimi-K2.6",
+    "contextWindow": 262144,
+    "maxOutputTokens": 235929,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 1027,
+      "activeParamsB": 32,
+      "defaultPrecision": "INT4",
+      "kvCacheFactor": 0.4,
+      "notes": "1T-parameter Muon-trained MoE (32B active) with vision"
+    },
+    "pricing": {
+      "inputPer1M": 0.65,
+      "outputPer1M": 3.41,
+      "cachedInputPer1M": 0.15,
+      "source": "OpenRouter / Moonshot",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 88,
+      "reasoning": 88,
+      "finance": 85,
+      "video": 54,
+      "agentic": 89,
+      "multilingual": 88,
+      "metrics": {
+        "sweBenchVerified": 76.5,
+        "liveCodeBench": 80.2,
+        "gpqaDiamond": 79.5,
+        "aime": 87,
+        "finBench": 83,
+        "videoMME": null,
+        "arenaElo": 1460
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Moonshot AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 125597,
+      "likes": 1631,
+      "safetensorsSizeGB": 595.2,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8",
+      "ggufNote": "1T total (~595GB native INT4) runs on 8x H100/H200 clusters."
+    },
+    "ecosystem": {
+      "providers": [
+        "moonshot",
+        "openrouter",
+        "together",
+        "fireworks",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Balanced 1T open-weight MoE excelling at agentic tool-use and coding.",
+      "bestFor": [
+        "Multi-step agentic tool calling",
+        "Balanced open-weight API pricing ($0.65/$3.41)"
+      ],
+      "tradeoffs": [
+        "262K context smaller than Kimi K3 series"
+      ]
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k2.5",
+    "name": "Kimi K2.5",
+    "provider": "MoonshotAI",
+    "family": "Kimi K2",
+    "releaseDate": "2026-01-27",
+    "openWeight": true,
+    "license": "Modified MIT",
+    "status": "active",
+    "openRouterId": "moonshotai/kimi-k2.5",
+    "huggingFaceId": "moonshotai/Kimi-K2.5",
+    "officialUrl": "https://huggingface.co/moonshotai/Kimi-K2.5",
+    "contextWindow": 262144,
+    "maxOutputTokens": 235929,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 1027,
+      "activeParamsB": 32,
+      "defaultPrecision": "INT4",
+      "kvCacheFactor": 0.4,
+      "notes": "Breakthrough 1T multimodal MoE (32B active)"
+    },
+    "pricing": {
+      "inputPer1M": 0.5,
+      "outputPer1M": 2.5,
+      "cachedInputPer1M": 0.15,
+      "source": "OpenRouter / Moonshot",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 86,
+      "reasoning": 86,
+      "finance": 83,
+      "video": 52,
+      "agentic": 87,
+      "multilingual": 87,
+      "metrics": {
+        "sweBenchVerified": 74,
+        "liveCodeBench": 78,
+        "gpqaDiamond": 77.5,
+        "aime": 85,
+        "finBench": 81,
+        "videoMME": null,
+        "arenaElo": 1448
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Moonshot AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 241037,
+      "likes": 2579,
+      "safetensorsSizeGB": 595.2,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8",
+      "ggufNote": "1T total (~595GB native INT4) runs on 8x H100/H200 clusters."
+    },
+    "ecosystem": {
+      "providers": [
+        "moonshot",
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Popular 1T open-weight agentic MoE with wide third-party inference support ($0.50/$2.50).",
+      "bestFor": [
+        "Budget agentic coding & vision",
+        "Wide provider availability (Together/Fireworks/DeepInfra)"
+      ],
+      "tradeoffs": [
+        "Outperformed by K2.7 Code and K3.1 Pro"
       ]
     }
   }

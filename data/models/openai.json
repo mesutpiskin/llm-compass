@@ -182,6 +182,349 @@
     }
   },
   {
+    "id": "openai/gpt-6.2-astra",
+    "name": "GPT-6.2 Astra",
+    "provider": "OpenAI",
+    "family": "GPT-6",
+    "releaseDate": "2026-11-17",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-6.2-astra",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "GPT-6.2 flagship reasoning & coding tier"
+    },
+    "pricing": {
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.4,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 94,
+      "reasoning": 96,
+      "finance": 95,
+      "video": 72,
+      "agentic": 95,
+      "multilingual": 94,
+      "metrics": {
+        "sweBenchVerified": 85.1,
+        "liveCodeBench": 87,
+        "gpqaDiamond": 88.2,
+        "aime": 95.5,
+        "finBench": 91.5,
+        "videoMME": 68,
+        "arenaElo": 1518
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "OpenAI Docs",
+        "SWE-bench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "GPT-6.2 flagship with strong reasoning, coding, and $0.40/1M cached input.",
+      "bestFor": [
+        "Complex architecture & code generation",
+        "Deep financial & quantitative research"
+      ],
+      "tradeoffs": [
+        "Same price as newer GPT-6.3 Astra"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-5.6-cyber",
+    "name": "GPT-5.6 Cyber",
+    "provider": "OpenAI",
+    "family": "GPT-5",
+    "releaseDate": "2026-10-29",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-5.6-cyber",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 400000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Specialized defensive cybersecurity & vulnerability auditing tier"
+    },
+    "pricing": {
+      "inputPer1M": 12.5,
+      "outputPer1M": 75,
+      "cachedInputPer1M": 1.25,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 95,
+      "reasoning": 95,
+      "finance": 88,
+      "video": 55,
+      "agentic": 94,
+      "multilingual": 90,
+      "metrics": {
+        "sweBenchVerified": 86,
+        "liveCodeBench": 86.5,
+        "gpqaDiamond": 87,
+        "aime": 92,
+        "finBench": 85,
+        "videoMME": null,
+        "arenaElo": 1500
+      },
+      "methodology": "Composite normalized 0–100 index across coding & security evals",
+      "sources": [
+        "OpenAI Docs"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Specialized OpenAI model for defensive security auditing, binary/code analysis, and hardening.",
+      "bestFor": [
+        "Vulnerability research & code security audits",
+        "Hardened enterprise red/blue-team workflows"
+      ],
+      "tradeoffs": [
+        "Very expensive ($12.50/$75 per 1M)",
+        "400K context"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-6.1-terra",
+    "name": "GPT-6.1 Terra",
+    "provider": "OpenAI",
+    "family": "GPT-6",
+    "releaseDate": "2026-10-26",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-6.1-terra",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Mid-tier GPT-6 model ($1/$5) with 1M context"
+    },
+    "pricing": {
+      "inputPer1M": 1,
+      "outputPer1M": 5,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 89,
+      "reasoning": 89,
+      "finance": 89,
+      "video": 66,
+      "agentic": 90,
+      "multilingual": 90,
+      "metrics": {
+        "sweBenchVerified": 78.5,
+        "liveCodeBench": 81.4,
+        "gpqaDiamond": 81,
+        "aime": 88,
+        "finBench": 86.2,
+        "videoMME": 63,
+        "arenaElo": 1478
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "OpenAI Docs",
+        "LiveCodeBench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Sweet-spot $1/$5 GPT-6 tier balancing strong coding, 1M context, and $0.05 cached input.",
+      "bestFor": [
+        "Production SaaS agents",
+        "Cost-effective daily coding & PR automation"
+      ],
+      "tradeoffs": [
+        "Slightly below Sol/Astra on hardest multi-step debugging"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "provider": "OpenAI",
+    "family": "GPT-6",
+    "releaseDate": "2026-09-22",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-6-luna",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Ultra-cheap $0.10/$0.50 GPT-6 fast tier"
+    },
+    "pricing": {
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.01,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 83,
+      "reasoning": 82,
+      "finance": 83,
+      "video": 62,
+      "agentic": 85,
+      "multilingual": 88,
+      "metrics": {
+        "sweBenchVerified": 71,
+        "liveCodeBench": 75,
+        "gpqaDiamond": 75.5,
+        "aime": 82,
+        "finBench": 80.5,
+        "videoMME": 60,
+        "arenaElo": 1445
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "OpenAI Docs"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Next-gen $0.10/$0.50 GPT-6 speedster — half the price of 5.6 Luna with higher intelligence.",
+      "bestFor": [
+        "High-throughput agents & sub-tasks",
+        "Real-time chat & document parsing at 1M context"
+      ],
+      "tradeoffs": [
+        "Less depth on novel algorithmic tasks than Sol/Astra"
+      ]
+    }
+  },
+  {
     "id": "openai/gpt-5.6-luna",
     "name": "GPT-5.6 Luna",
     "provider": "OpenAI",
@@ -266,6 +609,93 @@
       ],
       "tradeoffs": [
         "Not ideal for deeply ambiguous multi-file refactors"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-5.3-codex",
+    "name": "GPT-5.3 Codex",
+    "provider": "OpenAI",
+    "family": "GPT-5 Codex",
+    "releaseDate": "2026-02-24",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-5.3-codex",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 400000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Dedicated agentic software engineering model built for Codex CLI"
+    },
+    "pricing": {
+      "inputPer1M": 1.75,
+      "outputPer1M": 14,
+      "cachedInputPer1M": 0.44,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 91,
+      "reasoning": 87,
+      "finance": 82,
+      "video": 50,
+      "agentic": 92,
+      "multilingual": 86,
+      "metrics": {
+        "sweBenchVerified": 81.5,
+        "liveCodeBench": 83,
+        "gpqaDiamond": 79,
+        "aime": 86,
+        "finBench": 79.5,
+        "videoMME": null,
+        "arenaElo": 1468
+      },
+      "methodology": "Composite normalized 0–100 index across coding evals",
+      "sources": [
+        "OpenAI Codex Release",
+        "SWE-bench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Purpose-built agentic coding specialist optimized for terminal execution and patch reliability.",
+      "bestFor": [
+        "Autonomous repo edits in Codex CLI",
+        "CI/CD bug fixing & refactoring"
+      ],
+      "tradeoffs": [
+        "400K context",
+        "Superseded in general tasks by GPT-6.2 Sol"
       ]
     }
   },
@@ -437,7 +867,7 @@
     },
     "huggingFaceStats": {
       "downloads": 5307766,
-      "likes": 5350,
+      "likes": 5352,
       "safetensorsSizeGB": 13.8,
       "detectedLicense": "apache-2.0",
       "syncedAt": "2026-12-19"

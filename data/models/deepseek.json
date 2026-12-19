@@ -60,8 +60,8 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 38018,
-      "likes": 877,
+      "downloads": 38071,
+      "likes": 876,
       "safetensorsSizeGB": 892.8,
       "detectedLicense": "mit",
       "syncedAt": "2026-12-19"
@@ -139,7 +139,7 @@
       "notes": "Fast multimodal MLA MoE; runs on 128GB Mac Max or 2x RTX 5090 / 1x H100"
     },
     "pricing": {
-      "inputPer1M": 0.15,
+      "inputPer1M": 0.034,
       "outputPer1M": 0.6,
       "cachedInputPer1M": 0.03,
       "source": "OpenRouter / DeepSeek",
@@ -169,8 +169,8 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 90338,
-      "likes": 3907,
+      "downloads": 110420,
+      "likes": 3996,
       "safetensorsSizeGB": 510.3,
       "detectedLicense": "mit",
       "syncedAt": "2026-12-19"

@@ -106,6 +106,171 @@
     }
   },
   {
+    "id": "z-ai/glm-5.3-prime",
+    "name": "GLM 5.3 Prime",
+    "provider": "Z.ai",
+    "family": "GLM 5",
+    "releaseDate": "2026-09-23",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "z-ai/glm-5.3-prime",
+    "huggingFaceId": null,
+    "officialUrl": "https://open.bigmodel.cn",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Commercial high-reasoning GLM 5.3 edition"
+    },
+    "pricing": {
+      "inputPer1M": 1.68,
+      "outputPer1M": 5.28,
+      "cachedInputPer1M": 0.336,
+      "source": "OpenRouter / Z.ai",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 91,
+      "reasoning": 92,
+      "finance": 91,
+      "video": 0,
+      "agentic": 91,
+      "multilingual": 92,
+      "metrics": {
+        "sweBenchVerified": 80.8,
+        "liveCodeBench": 83.8,
+        "gpqaDiamond": 84,
+        "aime": 91.5,
+        "finBench": 88,
+        "videoMME": null,
+        "arenaElo": 1490
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Z.ai Docs"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "z-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Commercial high-reasoning GLM 5.3 tier for deep enterprise analysis and coding.",
+      "bestFor": [
+        "Complex Chinese & English financial/legal synthesis",
+        "Long-context reasoning"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Newer open-weight GLM 5.4 is cheaper and multimodal"
+      ]
+    }
+  },
+  {
+    "id": "z-ai/glm-5.3-flashx",
+    "name": "GLM 5.3 FlashX",
+    "provider": "Z.ai",
+    "family": "GLM 5",
+    "releaseDate": "2026-09-18",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "z-ai/glm-5.3-flashx",
+    "huggingFaceId": null,
+    "officialUrl": "https://open.bigmodel.cn",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Fast commercial multimodal GLM 5.3 with video & 1M context"
+    },
+    "pricing": {
+      "inputPer1M": 0.37,
+      "outputPer1M": 1.25,
+      "cachedInputPer1M": 0.075,
+      "source": "OpenRouter / Z.ai",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 87,
+      "reasoning": 88,
+      "finance": 86,
+      "video": 88,
+      "agentic": 88,
+      "multilingual": 90,
+      "metrics": {
+        "sweBenchVerified": 74.5,
+        "liveCodeBench": 79,
+        "gpqaDiamond": 79,
+        "aime": 87,
+        "finBench": 84,
+        "videoMME": 83,
+        "arenaElo": 1465
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Z.ai Docs"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "z-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Fast $0.37/$1.25 multimodal GLM tier with 1M context and native video understanding.",
+      "bestFor": [
+        "Video + document production pipelines",
+        "Fast tool-calling agents"
+      ],
+      "tradeoffs": [
+        "Closed API variant"
+      ]
+    }
+  },
+  {
     "id": "z-ai/glm-5.3-flash",
     "name": "GLM 5.3 Flash",
     "provider": "Z.ai",
@@ -167,7 +332,7 @@
       ]
     },
     "huggingFaceStats": {
-      "downloads": 3665375,
+      "downloads": 3454782,
       "likes": 3333,
       "safetensorsSizeGB": 328.3,
       "detectedLicense": "mit",
@@ -206,6 +371,413 @@
       ],
       "tradeoffs": [
         "Slightly behind Qwen4 35B A3B on pure coding benchmarks"
+      ]
+    }
+  },
+  {
+    "id": "z-ai/glm-5.3",
+    "name": "GLM 5.3",
+    "provider": "Z.ai",
+    "family": "GLM 5",
+    "releaseDate": "2026-08-18",
+    "openWeight": true,
+    "license": "MIT",
+    "status": "active",
+    "openRouterId": "z-ai/glm-5.3",
+    "huggingFaceId": "zai-org/GLM-5.3",
+    "officialUrl": "https://huggingface.co/zai-org/GLM-5.3",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 753,
+      "activeParamsB": 40,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.4,
+      "notes": "753B MoE (40B active) with ultra-cheap $0.07/1M input pricing"
+    },
+    "pricing": {
+      "inputPer1M": 0.0697,
+      "outputPer1M": 1.4,
+      "cachedInputPer1M": 0.069,
+      "source": "OpenRouter / Z.ai",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 90,
+      "reasoning": 91,
+      "finance": 89,
+      "video": 0,
+      "agentic": 90,
+      "multilingual": 91,
+      "metrics": {
+        "sweBenchVerified": 79.5,
+        "liveCodeBench": 82.8,
+        "gpqaDiamond": 82.5,
+        "aime": 90,
+        "finBench": 86.5,
+        "videoMME": null,
+        "arenaElo": 1484
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Z.ai Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 658289,
+      "likes": 2642,
+      "safetensorsSizeGB": 755.6,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "IQ4_XS",
+      "ollamaTag": "glm5:5.3",
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8 --quantization fp8",
+      "ggufNote": "753B MoE (~756GB FP8) runs on 8x H100/H200 or 512GB Mac Studio in IQ4_XS."
+    },
+    "ecosystem": {
+      "providers": [
+        "z-ai",
+        "openrouter",
+        "together",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "753B open-weight MoE with dirt-cheap $0.07/1M input and 1M context.",
+      "bestFor": [
+        "Input-heavy repo & financial filing digestion",
+        "Open-weight frontier coding"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Cluster-scale weights for self-hosting"
+      ]
+    }
+  },
+  {
+    "id": "z-ai/glm-5.2",
+    "name": "GLM 5.2",
+    "provider": "Z.ai",
+    "family": "GLM 5",
+    "releaseDate": "2026-06-16",
+    "openWeight": true,
+    "license": "MIT",
+    "status": "active",
+    "openRouterId": "z-ai/glm-5.2",
+    "huggingFaceId": "zai-org/GLM-5.2",
+    "officialUrl": "https://huggingface.co/zai-org/GLM-5.2",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 753,
+      "activeParamsB": 40,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.4,
+      "notes": "MIT-licensed 753B MoE with 1.25M+ monthly HF downloads"
+    },
+    "pricing": {
+      "inputPer1M": 0.62,
+      "outputPer1M": 2.42,
+      "cachedInputPer1M": 0.14,
+      "source": "OpenRouter / Z.ai",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 88,
+      "reasoning": 89,
+      "finance": 87,
+      "video": 0,
+      "agentic": 88,
+      "multilingual": 90,
+      "metrics": {
+        "sweBenchVerified": 77,
+        "liveCodeBench": 80.5,
+        "gpqaDiamond": 80,
+        "aime": 88,
+        "finBench": 84.5,
+        "videoMME": null,
+        "arenaElo": 1470
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Z.ai Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 1255540,
+      "likes": 5109,
+      "safetensorsSizeGB": 1506.7,
+      "detectedLicense": "mit",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "IQ4_XS",
+      "ollamaTag": "glm5:5.2",
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8 --quantization fp8",
+      "ggufNote": "753B MoE (~400GB IQ4_XS) fits on Mac Studio 512GB or 8x H100."
+    },
+    "ecosystem": {
+      "providers": [
+        "z-ai",
+        "openrouter",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Massively popular MIT-licensed 753B open-weight MoE (1.2M+ HF downloads).",
+      "bestFor": [
+        "Enterprise MIT-licensed self-hosting",
+        "Long-context coding & analysis"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Superseded by GLM 5.3 and GLM 5.4"
+      ]
+    }
+  },
+  {
+    "id": "z-ai/glm-4.7-flash",
+    "name": "GLM 4.7 Flash",
+    "provider": "Z.ai",
+    "family": "GLM 4",
+    "releaseDate": "2026-01-19",
+    "openWeight": true,
+    "license": "MIT",
+    "status": "active",
+    "openRouterId": "z-ai/glm-4.7-flash",
+    "huggingFaceId": "zai-org/GLM-4.7-Flash",
+    "officialUrl": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+    "contextWindow": 131072,
+    "maxOutputTokens": 117964,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 31,
+      "activeParamsB": 3,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.4,
+      "notes": "31B/3B MIT-licensed MoE local favorite — fits on a single 24GB GPU or 32–48GB Mac"
+    },
+    "pricing": {
+      "inputPer1M": 0.0605,
+      "outputPer1M": 0.4,
+      "cachedInputPer1M": null,
+      "source": "OpenRouter / Z.ai",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 79,
+      "reasoning": 80,
+      "finance": 77,
+      "video": 0,
+      "agentic": 79,
+      "multilingual": 85,
+      "metrics": {
+        "sweBenchVerified": 59,
+        "liveCodeBench": 69,
+        "gpqaDiamond": 70,
+        "aime": 78,
+        "finBench": 75.5,
+        "videoMME": null,
+        "arenaElo": 1408
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Z.ai Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 639737,
+      "likes": 1868,
+      "safetensorsSizeGB": 62.4,
+      "detectedLicense": "mit",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "glm4.7-flash",
+      "mlxRepo": "mlx-community/GLM-4.7-Flash-4bit",
+      "vllmFlag": "--max-model-len 65536",
+      "ggufNote": "Only ~19GB VRAM in Q4_K_M with 3B active params — blazing fast on RTX 3090/4090 and Mac 24–48GB!"
+    },
+    "ecosystem": {
+      "providers": [
+        "z-ai",
+        "openrouter",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "lm-studio",
+        "mlx",
+        "continue",
+        "opencode"
+      ]
+    },
+    "summary": {
+      "tagline": "Community-favorite MIT 31B/3B local MoE that flies on 24GB GPUs and MacBooks.",
+      "bestFor": [
+        "Offline local coding & chat on RTX 4090 / Mac 48GB",
+        "Fast local Ollama/MLX workflows"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Newer GLM 5.3 Flash adds vision/video and 1M context"
+      ]
+    }
+  },
+  {
+    "id": "z-ai/glm-4.6v",
+    "name": "GLM 4.6V",
+    "provider": "Z.ai",
+    "family": "GLM 4",
+    "releaseDate": "2025-12-08",
+    "openWeight": true,
+    "license": "MIT",
+    "status": "active",
+    "openRouterId": "z-ai/glm-4.6v",
+    "huggingFaceId": "zai-org/GLM-4.6V",
+    "officialUrl": "https://huggingface.co/zai-org/GLM-4.6V",
+    "contextWindow": 131072,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 108,
+      "activeParamsB": 12,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.45,
+      "notes": "108B/12B MIT multimodal vision & video MoE"
+    },
+    "pricing": {
+      "inputPer1M": 0.3,
+      "outputPer1M": 0.9,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter / Z.ai",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 78,
+      "reasoning": 80,
+      "finance": 79,
+      "video": 86,
+      "agentic": 80,
+      "multilingual": 85,
+      "metrics": {
+        "sweBenchVerified": 56,
+        "liveCodeBench": 65,
+        "gpqaDiamond": 70,
+        "aime": 75,
+        "finBench": 77,
+        "videoMME": 81.2,
+        "arenaElo": 1412
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Z.ai Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 6465,
+      "likes": 399,
+      "safetensorsSizeGB": 215.4,
+      "detectedLicense": "mit",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 2",
+      "ggufNote": "108B/12B fits in Q4_K_M (~65GB) on 1x H100 (80GB), RTX PRO 6000 (96GB), or Mac 128GB."
+    },
+    "ecosystem": {
+      "providers": [
+        "z-ai",
+        "openrouter",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "MIT-licensed 108B/12B vision & video MoE suitable for single-H100 or 128GB Mac self-hosting.",
+      "bestFor": [
+        "Self-hosted video & GUI screenshot understanding",
+        "Document OCR & chart parsing"
+      ],
+      "tradeoffs": [
+        "131K context smaller than GLM 5 series"
       ]
     }
   }

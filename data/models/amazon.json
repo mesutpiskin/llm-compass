@@ -1,0 +1,429 @@
+[
+  {
+    "id": "amazon/ergo-1.0",
+    "name": "Amazon Ergo",
+    "provider": "Amazon",
+    "family": "Amazon Ergo",
+    "releaseDate": "2026-12-01",
+    "openWeight": true,
+    "license": "Amazon Open Model",
+    "status": "active",
+    "openRouterId": "amazon/ergo-1.0",
+    "huggingFaceId": "Amazon-FMR/Ergo",
+    "officialUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 1106,
+      "activeParamsB": 44,
+      "defaultPrecision": "MXFP4",
+      "kvCacheFactor": 0.35,
+      "notes": "1.1T-parameter open-weight enterprise MoE (~626GB native weights) with 1M context and ultra-cheap prompt caching"
+    },
+    "pricing": {
+      "inputPer1M": 0.78,
+      "outputPer1M": 2.34,
+      "cachedInputPer1M": 0.026,
+      "source": "OpenRouter / AWS Bedrock",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 91,
+      "reasoning": 93,
+      "finance": 92,
+      "video": 0,
+      "agentic": 92,
+      "multilingual": 90,
+      "metrics": {
+        "sweBenchVerified": 81.2,
+        "liveCodeBench": 84,
+        "gpqaDiamond": 85.4,
+        "aime": 92,
+        "finBench": 89.5,
+        "videoMME": null,
+        "arenaElo": 1496
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Amazon FMR Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 73533,
+      "likes": 3314,
+      "safetensorsSizeGB": 626.1,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8",
+      "ggufNote": "1.1T MoE (~626GB native) requires 8x H200 (1.1TB) or multi-node cluster; ultra-cheap cached input ($0.026/1M) on Bedrock/OpenRouter."
+    },
+    "ecosystem": {
+      "providers": [
+        "aws-bedrock",
+        "openrouter",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Amazon's 1.1T open-weight frontier MoE with 1M context and industry-low $0.026/1M cached input.",
+      "bestFor": [
+        "AWS Bedrock enterprise coding & financial pipelines",
+        "Cache-heavy agent workflows with huge context",
+        "Sovereign open-weight cluster deployments"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Cluster-scale weights for self-hosting"
+      ]
+    }
+  },
+  {
+    "id": "amazon/nova-2-lite-v1",
+    "name": "Amazon Nova 2 Lite",
+    "provider": "Amazon",
+    "family": "Amazon Nova",
+    "releaseDate": "2025-12-02",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "amazon/nova-2-lite-v1",
+    "huggingFaceId": null,
+    "officialUrl": "https://aws.amazon.com/bedrock/nova/",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65535,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Fast 1M-context AWS multimodal model with native video understanding"
+    },
+    "pricing": {
+      "inputPer1M": 0.33,
+      "outputPer1M": 2.75,
+      "cachedInputPer1M": null,
+      "source": "OpenRouter / AWS Bedrock",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 78,
+      "reasoning": 80,
+      "finance": 81,
+      "video": 85,
+      "agentic": 80,
+      "multilingual": 83,
+      "metrics": {
+        "sweBenchVerified": 57,
+        "liveCodeBench": 66,
+        "gpqaDiamond": 70,
+        "aime": 74,
+        "finBench": 79,
+        "videoMME": 80.2,
+        "arenaElo": 1405
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "AWS Nova Docs",
+        "Video-MME"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "aws-bedrock",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "AWS-native 1M-context multimodal model with strong video and document analysis.",
+      "bestFor": [
+        "AWS Bedrock video & PDF processing",
+        "Enterprise document compliance",
+        "Balanced cost multimodal tasks"
+      ],
+      "tradeoffs": [
+        "Higher output price than open-weight flash models"
+      ]
+    }
+  },
+  {
+    "id": "amazon/nova-pro-v1",
+    "name": "Amazon Nova Pro 1.0",
+    "provider": "Amazon",
+    "family": "Amazon Nova",
+    "releaseDate": "2024-12-05",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "amazon/nova-pro-v1",
+    "huggingFaceId": null,
+    "officialUrl": "https://aws.amazon.com/bedrock/nova/",
+    "contextWindow": 300000,
+    "maxOutputTokens": 5120,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "General-purpose AWS enterprise multimodal model"
+    },
+    "pricing": {
+      "inputPer1M": 0.8,
+      "outputPer1M": 3.2,
+      "cachedInputPer1M": null,
+      "source": "OpenRouter / AWS Bedrock",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 72,
+      "reasoning": 73,
+      "finance": 76,
+      "video": 65,
+      "agentic": 73,
+      "multilingual": 79,
+      "metrics": {
+        "sweBenchVerified": 45,
+        "liveCodeBench": 55,
+        "gpqaDiamond": 58,
+        "aime": 56,
+        "finBench": 74,
+        "videoMME": 62,
+        "arenaElo": 1340
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "AWS Nova Technical Report"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "aws-bedrock",
+        "openrouter"
+      ],
+      "harnesses": [
+        "litellm",
+        "continue"
+      ]
+    },
+    "summary": {
+      "tagline": "Proven AWS Bedrock multimodal workhorse for enterprise RAG and workflows.",
+      "bestFor": [
+        "Existing AWS Bedrock enterprise pipelines",
+        "Structured extraction & RAG"
+      ],
+      "tradeoffs": [
+        "5K max output limit",
+        "Superseded by Amazon Ergo and Nova 2 Lite"
+      ]
+    }
+  },
+  {
+    "id": "amazon/nova-lite-v1",
+    "name": "Amazon Nova Lite 1.0",
+    "provider": "Amazon",
+    "family": "Amazon Nova",
+    "releaseDate": "2024-12-05",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "amazon/nova-lite-v1",
+    "huggingFaceId": null,
+    "officialUrl": "https://aws.amazon.com/bedrock/nova/",
+    "contextWindow": 300000,
+    "maxOutputTokens": 5120,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Ultra-low-cost multimodal AWS tier"
+    },
+    "pricing": {
+      "inputPer1M": 0.06,
+      "outputPer1M": 0.24,
+      "cachedInputPer1M": null,
+      "source": "OpenRouter / AWS Bedrock",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 64,
+      "reasoning": 65,
+      "finance": 68,
+      "video": 58,
+      "agentic": 64,
+      "multilingual": 74,
+      "metrics": {
+        "sweBenchVerified": null,
+        "liveCodeBench": 44,
+        "gpqaDiamond": 49,
+        "aime": null,
+        "finBench": 66,
+        "videoMME": 55,
+        "arenaElo": 1295
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "AWS Nova Technical Report"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "aws-bedrock",
+        "openrouter"
+      ],
+      "harnesses": [
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Ultra-cheap ($0.06/$0.24) AWS Bedrock multimodal model for high-volume image/text pipelines.",
+      "bestFor": [
+        "High-volume image captioning & classification on AWS",
+        "Budget summarization"
+      ],
+      "tradeoffs": [
+        "Limited reasoning depth and 5K output cap"
+      ]
+    }
+  },
+  {
+    "id": "amazon/nova-micro-v1",
+    "name": "Amazon Nova Micro 1.0",
+    "provider": "Amazon",
+    "family": "Amazon Nova",
+    "releaseDate": "2024-12-05",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "amazon/nova-micro-v1",
+    "huggingFaceId": null,
+    "officialUrl": "https://aws.amazon.com/bedrock/nova/",
+    "contextWindow": 128000,
+    "maxOutputTokens": 5120,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Lowest-latency text-only AWS Bedrock tier"
+    },
+    "pricing": {
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.14,
+      "cachedInputPer1M": null,
+      "source": "OpenRouter / AWS Bedrock",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 58,
+      "reasoning": 59,
+      "finance": 62,
+      "video": 0,
+      "agentic": 58,
+      "multilingual": 70,
+      "metrics": {
+        "sweBenchVerified": null,
+        "liveCodeBench": 38,
+        "gpqaDiamond": 42,
+        "aime": null,
+        "finBench": 60,
+        "videoMME": null,
+        "arenaElo": 1255
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "AWS Nova Technical Report"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "aws-bedrock",
+        "openrouter"
+      ],
+      "harnesses": [
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Ultra-fast text-only AWS Bedrock model for routing, tagging, and massive batch jobs.",
+      "bestFor": [
+        "Intent routing & classification",
+        "Ultra-cheap text translation & extraction"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Not suited for complex coding or reasoning"
+      ]
+    }
+  }
+]
