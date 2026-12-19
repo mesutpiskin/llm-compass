@@ -1,0 +1,41 @@
+data/models/amazon.json
+  s_ccad146c036b18::t_6057367ce0dd75 1-429
+data/models/anthropic.json
+  s_ccad146c036b18::t_0ecbca7d39dca7 95-180,183,187,206,209-211,216-221,223-229,231,233-234,251,256,258-260,263,358-359,362,366,385,388-390,395-400,402-499,503,520-694,700,702,705
+data/models/deepseek.json
+  s_ccad146c036b18::t_3ca7ce020d6488 63-64,142,172-173
+data/models/google.json
+  s_ccad146c036b18::t_8cbd8bc645e719 2-268,360-361,364,368,372,389,392-394,399-404,406-412,436,438-439,442,447-448,450-451,455,476,479-481,486-491,493-499,524,526-527,530,535-536,538-541,543-547,551-554,561-564,567-570,575-578,581-582,585-587,591,594-595,598-600,603,605,609,611-612,615,680-681,720-822
+data/models/meta.json
+  s_ccad146c036b18::t_f935bd9c724591 2-101,419-722
+data/models/minimax.json
+  s_ccad146c036b18::t_84ba03cf0cc61d 120-121,149-150
+data/models/mistral.json
+  s_ccad146c036b18::t_496bd2e0502a97 63,168-169,270-271
+data/models/moonshot.json
+  s_ccad146c036b18::t_22ca89d2a3c01c 64-65,108-208,270,311-515
+data/models/nvidia.json
+  s_ccad146c036b18::t_af996592160366 64,164
+data/models/openai.json
+  s_ccad146c036b18::t_7fe51ded768f2f 184-526,615-701,870
+data/models/qwen.json
+  s_ccad146c036b18::t_403082ef37318e 151-152,259
+data/models/z-ai.json
+  s_ccad146c036b18::t_50a9c41e37296d 108-272,335,376-782
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c44fad3c16fccfe31a5ed9836db7c834fc3f8c35",
+  "prompts": {},
+  "sessions": {
+    "s_ccad146c036b18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28da8-1750-7612-a318-963c93602218",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Pişkin <mesutpiskin@outlook.com>"
+    }
+  }
+}
