@@ -1,0 +1,310 @@
+[
+  {
+    "id": "mistralai/mistral-large-4-0",
+    "name": "Mistral Large 4",
+    "provider": "Mistral",
+    "family": "Mistral 4",
+    "releaseDate": "2026-10-06",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "mistralai/mistral-large-4-0",
+    "huggingFaceId": "mistralai/Mistral-Large-4-1T-A52B",
+    "officialUrl": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 1000,
+      "activeParamsB": 52,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.4,
+      "notes": "1T-parameter European open-weight MoE flagship with 52B active params"
+    },
+    "pricing": {
+      "inputPer1M": 0.7,
+      "outputPer1M": 2.1,
+      "cachedInputPer1M": 0.18,
+      "source": "OpenRouter / Mistral",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 91,
+      "reasoning": 92,
+      "finance": 91,
+      "video": 64,
+      "agentic": 90,
+      "multilingual": 95,
+      "metrics": {
+        "sweBenchVerified": 80.5,
+        "liveCodeBench": 83.2,
+        "gpqaDiamond": 84.5,
+        "aime": 91,
+        "finBench": 88.8,
+        "videoMME": 60,
+        "arenaElo": 1492
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Mistral AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 639223,
+      "likes": 1693,
+      "safetensorsSizeGB": null,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "FP8",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8 --quantization fp8",
+      "ggufNote": "Enterprise cluster scale: 1T params requires 8x H200 (1.1TB) in FP8."
+    },
+    "ecosystem": {
+      "providers": [
+        "mistral",
+        "azure-ai",
+        "aws-bedrock",
+        "vertex-ai",
+        "openrouter",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "European frontier 1T open-weight MoE with elite multilingual & enterprise compliance.",
+      "bestFor": [
+        "EU/sovereign enterprise deployments",
+        "Multilingual financial & legal workflows",
+        "Strong open-weight API alternative ($0.70/$2.10)"
+      ],
+      "tradeoffs": [
+        "Too large for single-machine local hosting"
+      ]
+    }
+  },
+  {
+    "id": "mistralai/mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "provider": "Mistral",
+    "family": "Mistral 5",
+    "releaseDate": "2026-12-17",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "mistralai/mistral-5-flash",
+    "huggingFaceId": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "officialUrl": "https://mistral.ai",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 422,
+      "activeParamsB": 24,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.4,
+      "notes": "High-efficiency 422B/24B MoE with 1M context and vision"
+    },
+    "pricing": {
+      "inputPer1M": 0.084,
+      "outputPer1M": 0.24,
+      "cachedInputPer1M": 0.02,
+      "source": "OpenRouter / Mistral",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 87,
+      "reasoning": 88,
+      "finance": 87,
+      "video": 62,
+      "agentic": 87,
+      "multilingual": 93,
+      "metrics": {
+        "sweBenchVerified": 74.5,
+        "liveCodeBench": 79,
+        "gpqaDiamond": 79.5,
+        "aime": 87,
+        "finBench": 84.5,
+        "videoMME": 58,
+        "arenaElo": 1468
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Mistral AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 1840,
+      "likes": 586,
+      "safetensorsSizeGB": null,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 4 --quantization fp8",
+      "ggufNote": "Runs in Q4_K_M (~250GB) on a 512GB Mac Studio or 4x H100 cluster."
+    },
+    "ecosystem": {
+      "providers": [
+        "mistral",
+        "openrouter",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Shockingly cheap ($0.08/$0.24) 1M-context European MoE for high-volume production.",
+      "bestFor": [
+        "Massive document & multilingual pipelines",
+        "Cost-effective agent swarms",
+        "4x H100 or 512GB Mac Studio self-hosting"
+      ],
+      "tradeoffs": [
+        "Preview weights require server-grade RAM"
+      ]
+    }
+  },
+  {
+    "id": "mistralai/mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "provider": "Mistral",
+    "family": "Mistral 5",
+    "releaseDate": "2026-12-17",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "mistralai/mistral-5-nano",
+    "huggingFaceId": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "officialUrl": "https://mistral.ai",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 95,
+      "activeParamsB": 7,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.4,
+      "notes": "95B total / 7B active MoE — fits on 64GB Dual GPU or 128GB Mac Max"
+    },
+    "pricing": {
+      "inputPer1M": 0.042,
+      "outputPer1M": 0.12,
+      "cachedInputPer1M": 0.01,
+      "source": "OpenRouter / Mistral",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 82,
+      "reasoning": 83,
+      "finance": 82,
+      "video": 58,
+      "agentic": 83,
+      "multilingual": 90,
+      "metrics": {
+        "sweBenchVerified": 66,
+        "liveCodeBench": 73,
+        "gpqaDiamond": 74,
+        "aime": 82,
+        "finBench": 80,
+        "videoMME": 55,
+        "arenaElo": 1432
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Mistral AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 6081,
+      "likes": 1555,
+      "safetensorsSizeGB": null,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 1 --quantization fp8",
+      "ggufNote": "Q4_K_M (~57GB) fits on 2x RTX 5090 (64GB), 1x H100 (80GB), or Mac M4 Max 128GB at high tok/s."
+    },
+    "ecosystem": {
+      "providers": [
+        "mistral",
+        "openrouter",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "opencode",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Fast 95B/7B MoE with 1M context and vision — ultra-cheap API ($0.04/$0.12) & 64–128GB local fit.",
+      "bestFor": [
+        "Workstation/Mac 128GB local 1M-context workhorse",
+        "Ultra-low-cost extraction & European languages",
+        "Fast agent sub-tasks"
+      ],
+      "tradeoffs": [
+        "Too big for single 24GB/32GB consumer GPU"
+      ]
+    }
+  }
+]

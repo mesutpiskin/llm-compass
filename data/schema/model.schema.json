@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mesutpiskin.github.io/llm-compass/schema/model.schema.json",
+  "title": "LLM Compass Model Record",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "provider",
+    "family",
+    "releaseDate",
+    "openWeight",
+    "license",
+    "contextWindow",
+    "maxOutputTokens",
+    "modalities",
+    "architecture",
+    "pricing",
+    "benchmarks",
+    "ecosystem",
+    "summary"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+/[a-z0-9._-]+$",
+      "description": "Canonical model identifier (provider/slug)"
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "provider": { "type": "string", "minLength": 1 },
+    "family": { "type": "string", "minLength": 1 },
+    "releaseDate": { "type": "string", "format": "date" },
+    "openWeight": { "type": "boolean" },
+    "license": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": ["active", "preview", "legacy"],
+      "default": "active"
+    },
+    "openRouterId": { "type": ["string", "null"] },
+    "huggingFaceId": { "type": ["string", "null"] },
+    "officialUrl": { "type": "string", "format": "uri" },
+    "contextWindow": { "type": "integer", "minimum": 1024 },
+    "maxOutputTokens": { "type": "integer", "minimum": 256 },
+    "modalities": {
+      "type": "object",
+      "required": ["input", "output"],
+      "properties": {
+        "input": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["text", "image", "audio", "video", "file"] },
+          "minItems": 1
+        },
+        "output": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["text", "image", "audio"] },
+          "minItems": 1
+        }
+      }
+    },
+    "architecture": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "enum": ["dense", "moe", "hybrid", "proprietary"] },
+        "totalParamsB": { "type": ["number", "null"], "minimum": 0.5 },
+        "activeParamsB": { "type": ["number", "null"], "minimum": 0.5 },
+        "defaultPrecision": { "type": "string" },
+        "kvCacheFactor": { "type": "number", "minimum": 0.1, "maximum": 2.0 },
+        "notes": { "type": "string" }
+      }
+    },
+    "pricing": {
+      "type": "object",
+      "required": ["inputPer1M", "outputPer1M", "source", "updatedAt"],
+      "properties": {
+        "inputPer1M": { "type": "number", "minimum": 0 },
+        "outputPer1M": { "type": "number", "minimum": 0 },
+        "cachedInputPer1M": { "type": ["number", "null"], "minimum": 0 },
+        "source": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date" }
+      }
+    },
+    "benchmarks": {
+      "type": "object",
+      "required": ["coding", "reasoning", "finance", "video", "agentic", "multilingual", "methodology"],
+      "properties": {
+        "coding": { "type": "number", "minimum": 0, "maximum": 100 },
+        "reasoning": { "type": "number", "minimum": 0, "maximum": 100 },
+        "finance": { "type": "number", "minimum": 0, "maximum": 100 },
+        "video": { "type": "number", "minimum": 0, "maximum": 100 },
+        "agentic": { "type": "number", "minimum": 0, "maximum": 100 },
+        "multilingual": { "type": "number", "minimum": 0, "maximum": 100 },
+        "metrics": {
+          "type": "object",
+          "properties": {
+            "sweBenchVerified": { "type": ["number", "null"] },
+            "liveCodeBench": { "type": ["number", "null"] },
+            "gpqaDiamond": { "type": ["number", "null"] },
+            "aime": { "type": ["number", "null"] },
+            "finBench": { "type": ["number", "null"] },
+            "videoMME": { "type": ["number", "null"] },
+            "arenaElo": { "type": ["number", "null"] }
+          }
+        },
+        "methodology": { "type": "string" },
+        "sources": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "huggingFaceStats": {
+      "type": ["object", "null"],
+      "properties": {
+        "downloads": { "type": ["integer", "null"] },
+        "likes": { "type": ["integer", "null"] },
+        "safetensorsSizeGB": { "type": ["number", "null"] },
+        "detectedLicense": { "type": ["string", "null"] },
+        "syncedAt": { "type": ["string", "null"] }
+      }
+    },
+    "localRuntime": {
+      "type": ["object", "null"],
+      "properties": {
+        "recommendedQuant": { "type": "string" },
+        "ollamaTag": { "type": ["string", "null"] },
+        "mlxRepo": { "type": ["string", "null"] },
+        "vllmFlag": { "type": ["string", "null"] },
+        "ggufNote": { "type": ["string", "null"] }
+      }
+    },
+    "ecosystem": {
+      "type": "object",
+      "required": ["providers", "harnesses"],
+      "properties": {
+        "providers": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "harnesses": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["tagline", "bestFor", "tradeoffs"],
+      "properties": {
+        "tagline": { "type": "string" },
+        "bestFor": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "tradeoffs": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+      }
+    }
+  }
+}

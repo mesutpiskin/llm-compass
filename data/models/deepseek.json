@@ -1,0 +1,219 @@
+[
+  {
+    "id": "deepseek/deepseek-v4-pro-0813",
+    "name": "DeepSeek V4 Pro",
+    "provider": "DeepSeek",
+    "family": "DeepSeek V4",
+    "releaseDate": "2026-08-12",
+    "openWeight": true,
+    "license": "MIT",
+    "status": "active",
+    "openRouterId": "deepseek/deepseek-v4-pro-0813",
+    "huggingFaceId": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "officialUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 685,
+      "activeParamsB": 37,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.35,
+      "notes": "MLA (Multi-head Latent Attention) MoE with tiny KV cache footprint and native FP8"
+    },
+    "pricing": {
+      "inputPer1M": 0.66,
+      "outputPer1M": 1.98,
+      "cachedInputPer1M": 0.14,
+      "source": "OpenRouter / DeepSeek",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 93,
+      "reasoning": 95,
+      "finance": 92,
+      "video": 0,
+      "agentic": 91,
+      "multilingual": 91,
+      "metrics": {
+        "sweBenchVerified": 83.4,
+        "liveCodeBench": 86.5,
+        "gpqaDiamond": 87.2,
+        "aime": 95,
+        "finBench": 89.4,
+        "videoMME": null,
+        "arenaElo": 1508
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "DeepSeek Technical Report",
+        "SWE-bench",
+        "LiveCodeBench"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 38018,
+      "likes": 877,
+      "safetensorsSizeGB": 892.8,
+      "detectedLicense": "mit",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "IQ4_XS",
+      "ollamaTag": "deepseek-v4:pro",
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8 --enable-chunked-prefill",
+      "ggufNote": "685B total requires 512GB Mac Studio (IQ4_XS ~370GB) or 8x H100/H200 in FP8."
+    },
+    "ecosystem": {
+      "providers": [
+        "deepseek",
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "aws-bedrock",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "MIT-licensed open-weight frontier giant rivaling closed flagships at 1/10th the API price.",
+      "bestFor": [
+        "Frontier open-weight coding & math",
+        "Quantitative finance & algorithmic reasoning",
+        "Enterprise VPC self-hosting without vendor lock-in"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Requires cluster or 512GB Mac Studio to self-host"
+      ]
+    }
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek V4.1 Flash",
+    "provider": "DeepSeek",
+    "family": "DeepSeek V4",
+    "releaseDate": "2026-12-14",
+    "openWeight": true,
+    "license": "MIT",
+    "status": "active",
+    "openRouterId": "deepseek/deepseek-v4.1-flash-1214",
+    "huggingFaceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "officialUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 140,
+      "activeParamsB": 12,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.35,
+      "notes": "Fast multimodal MLA MoE; runs on 128GB Mac Max or 2x RTX 5090 / 1x H100"
+    },
+    "pricing": {
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6,
+      "cachedInputPer1M": 0.03,
+      "source": "OpenRouter / DeepSeek",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 89,
+      "reasoning": 90,
+      "finance": 88,
+      "video": 66,
+      "agentic": 89,
+      "multilingual": 89,
+      "metrics": {
+        "sweBenchVerified": 77.8,
+        "liveCodeBench": 82.4,
+        "gpqaDiamond": 81.9,
+        "aime": 90,
+        "finBench": 85.2,
+        "videoMME": 62,
+        "arenaElo": 1476
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "DeepSeek Model Card",
+        "LiveCodeBench",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 90338,
+      "likes": 3907,
+      "safetensorsSizeGB": 510.3,
+      "detectedLicense": "mit",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "deepseek-v4.1:flash",
+      "mlxRepo": "mlx-community/DeepSeek-V4.1-Flash-4bit",
+      "vllmFlag": "--tensor-parallel-size 2",
+      "ggufNote": "Q4_K_M (~84GB) runs smoothly on Mac M4 Max 128GB or RTX PRO 6000 96GB."
+    },
+    "ecosystem": {
+      "providers": [
+        "deepseek",
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "ollama",
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "mlx",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Insane cost-to-intelligence ratio ($0.15/$0.60) with 1M context, vision, and MIT open weights.",
+      "bestFor": [
+        "Budget-friendly coding agents & CI pipelines",
+        "128GB Mac / 96GB Workstation local powerhouses",
+        "High-volume financial & research analysis"
+      ],
+      "tradeoffs": [
+        "Needs >80GB RAM/VRAM for local hosting"
+      ]
+    }
+  }
+]

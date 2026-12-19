@@ -1,0 +1,272 @@
+[
+  {
+    "id": "anthropic/claude-opus-5.5",
+    "name": "Claude Opus 5.5",
+    "provider": "Anthropic",
+    "family": "Claude 5",
+    "releaseDate": "2026-09-22",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "anthropic/claude-opus-5.5",
+    "huggingFaceId": null,
+    "officialUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 64000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Flagship coding & long-horizon agentic model"
+    },
+    "pricing": {
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.4,
+      "source": "OpenRouter / Anthropic",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 97,
+      "reasoning": 95,
+      "finance": 95,
+      "video": 68,
+      "agentic": 98,
+      "multilingual": 94,
+      "metrics": {
+        "sweBenchVerified": 88.6,
+        "liveCodeBench": 87.4,
+        "gpqaDiamond": 87.8,
+        "aime": 93.5,
+        "finBench": 92.8,
+        "videoMME": 64,
+        "arenaElo": 1528
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & coding benchmarks",
+      "sources": [
+        "Anthropic Model Card",
+        "SWE-bench Verified",
+        "Chatbot Arena"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "anthropic",
+        "aws-bedrock",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "claude-code",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Gold standard for autonomous software engineering, nuanced writing, and complex financial analysis.",
+      "bestFor": [
+        "End-to-end repository refactoring in Claude Code",
+        "Deep financial & legal document synthesis",
+        "Long-horizon multi-tool agent sessions"
+      ],
+      "tradeoffs": [
+        "No native video/audio stream input",
+        "Premium output pricing ($20/1M)"
+      ]
+    }
+  },
+  {
+    "id": "anthropic/claude-sonnet-5.5",
+    "name": "Claude Sonnet 5.5",
+    "provider": "Anthropic",
+    "family": "Claude 5",
+    "releaseDate": "2026-09-28",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "anthropic/claude-sonnet-5.5",
+    "huggingFaceId": null,
+    "officialUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 64000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "High-speed coding & enterprise default"
+    },
+    "pricing": {
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.2,
+      "source": "OpenRouter / Anthropic",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 94,
+      "reasoning": 91,
+      "finance": 92,
+      "video": 64,
+      "agentic": 95,
+      "multilingual": 92,
+      "metrics": {
+        "sweBenchVerified": 85.2,
+        "liveCodeBench": 84,
+        "gpqaDiamond": 83.4,
+        "aime": 89,
+        "finBench": 89.6,
+        "videoMME": 61,
+        "arenaElo": 1502
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & coding benchmarks",
+      "sources": [
+        "Anthropic Model Card",
+        "SWE-bench Verified"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "anthropic",
+        "aws-bedrock",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "claude-code",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "The everyday coding champion — fast, reliable tool-calling, and half the price of Opus.",
+      "bestFor": [
+        "Interactive IDE pair programming (Cursor / Cline)",
+        "CI/CD code review & automated test generation",
+        "Enterprise PDF & earnings report analysis"
+      ],
+      "tradeoffs": [
+        "No native video/audio input"
+      ]
+    }
+  },
+  {
+    "id": "anthropic/claude-haiku-5.5",
+    "name": "Claude Haiku 5.5",
+    "provider": "Anthropic",
+    "family": "Claude 5",
+    "releaseDate": "2026-10-07",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "anthropic/claude-haiku-5.5",
+    "huggingFaceId": null,
+    "officialUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 64000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Ultra-low-latency 1M-context fast tier"
+    },
+    "pricing": {
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.01,
+      "source": "OpenRouter / Anthropic",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 83,
+      "reasoning": 79,
+      "finance": 81,
+      "video": 56,
+      "agentic": 85,
+      "multilingual": 85,
+      "metrics": {
+        "sweBenchVerified": 71.5,
+        "liveCodeBench": 73,
+        "gpqaDiamond": 72.5,
+        "aime": 78,
+        "finBench": 79.5,
+        "videoMME": 54,
+        "arenaElo": 1442
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Anthropic Docs",
+        "SWE-bench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "anthropic",
+        "aws-bedrock",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "claude-code",
+        "opencode",
+        "cursor",
+        "cline",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Blazing fast, dirt-cheap ($0.10/$0.50) 1M-context Claude for sub-agents and real-time UX.",
+      "bestFor": [
+        "Sub-agent search & repo exploration",
+        "High-throughput extraction & customer support",
+        "Low-latency tool routing"
+      ],
+      "tradeoffs": [
+        "Less suited for deep architectural planning than Sonnet/Opus"
+      ]
+    }
+  }
+]

@@ -1,0 +1,483 @@
+[
+  {
+    "id": "openai/gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "family": "GPT-6",
+    "releaseDate": "2026-12-11",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-6.3-astra",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Frontier reasoning & multimodal flagship"
+    },
+    "pricing": {
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 2,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 95,
+      "reasoning": 97,
+      "finance": 96,
+      "video": 78,
+      "agentic": 96,
+      "multilingual": 95,
+      "metrics": {
+        "sweBenchVerified": 86.4,
+        "liveCodeBench": 88.2,
+        "gpqaDiamond": 89.1,
+        "aime": 96.7,
+        "finBench": 92.4,
+        "videoMME": 74,
+        "arenaElo": 1525
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & community benchmarks",
+      "sources": [
+        "OpenAI System Card",
+        "SWE-bench",
+        "LiveCodeBench",
+        "Chatbot Arena"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Top-tier frontier reasoning, quantitative finance, and complex software architecture.",
+      "bestFor": [
+        "Hard systems engineering & debugging",
+        "Quantitative financial modeling & filings",
+        "Multi-step autonomous research"
+      ],
+      "tradeoffs": [
+        "High output token cost ($40/1M)",
+        "No native video input stream"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-6.2-sol",
+    "name": "GPT-6.2 Sol",
+    "provider": "OpenAI",
+    "family": "GPT-6",
+    "releaseDate": "2026-11-17",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-6.2-sol",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Balanced frontier workhorse"
+    },
+    "pricing": {
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.5,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 92,
+      "reasoning": 91,
+      "finance": 91,
+      "video": 70,
+      "agentic": 93,
+      "multilingual": 92,
+      "metrics": {
+        "sweBenchVerified": 82.8,
+        "liveCodeBench": 84.5,
+        "gpqaDiamond": 84.2,
+        "aime": 91,
+        "finBench": 88.5,
+        "videoMME": 68,
+        "arenaElo": 1495
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & community benchmarks",
+      "sources": [
+        "OpenAI Docs",
+        "SWE-bench",
+        "LiveCodeBench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "High-throughput workhorse delivering 95% of flagship coding quality at 1/4 the cost.",
+      "bestFor": [
+        "Daily coding agents & PR reviews",
+        "Production document & financial extraction",
+        "1M-context repo analysis"
+      ],
+      "tradeoffs": [
+        "Slightly lower ceiling on Olympiad-level math than Astra"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-5.6-luna",
+    "name": "GPT-5.6 Luna",
+    "provider": "OpenAI",
+    "family": "GPT-5",
+    "releaseDate": "2026-07-09",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "openai/gpt-5.6-luna",
+    "huggingFaceId": null,
+    "officialUrl": "https://platform.openai.com/docs/models",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Ultra-fast low-cost 1M-context tier"
+    },
+    "pricing": {
+      "inputPer1M": 0.2,
+      "outputPer1M": 1.2,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter / OpenAI API",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 81,
+      "reasoning": 80,
+      "finance": 81,
+      "video": 62,
+      "agentic": 83,
+      "multilingual": 86,
+      "metrics": {
+        "sweBenchVerified": 69,
+        "liveCodeBench": 73.5,
+        "gpqaDiamond": 74,
+        "aime": 80,
+        "finBench": 79,
+        "videoMME": 60,
+        "arenaElo": 1435
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & community benchmarks",
+      "sources": [
+        "OpenAI Docs",
+        "LiveCodeBench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "openai",
+        "azure-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "codex-cli",
+        "opencode",
+        "cursor",
+        "cline",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Fast, budget-friendly 1M-context OpenAI tier for high-volume pipelines and sub-agents.",
+      "bestFor": [
+        "High-volume classification & RAG",
+        "Fast sub-agent routing",
+        "Cost-sensitive SaaS backends"
+      ],
+      "tradeoffs": [
+        "Not ideal for deeply ambiguous multi-file refactors"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-oss-120b",
+    "name": "gpt-oss-120b",
+    "provider": "OpenAI",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "openai/gpt-oss-120b",
+    "huggingFaceId": "openai/gpt-oss-120b",
+    "officialUrl": "https://huggingface.co/openai/gpt-oss-120b",
+    "contextWindow": 131072,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 117,
+      "activeParamsB": 5.1,
+      "defaultPrecision": "MXFP4",
+      "kvCacheFactor": 0.45,
+      "notes": "Sparse MoE natively quantized to MXFP4; runs on a single 80GB H100 or 128GB Mac"
+    },
+    "pricing": {
+      "inputPer1M": 0.037,
+      "outputPer1M": 0.17,
+      "cachedInputPer1M": 0.02,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 82,
+      "reasoning": 85,
+      "finance": 82,
+      "video": 0,
+      "agentic": 84,
+      "multilingual": 82,
+      "metrics": {
+        "sweBenchVerified": 65,
+        "liveCodeBench": 74,
+        "gpqaDiamond": 78.5,
+        "aime": 86,
+        "finBench": 80.5,
+        "videoMME": null,
+        "arenaElo": 1410
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "OpenAI Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 1693465,
+      "likes": 5524,
+      "safetensorsSizeGB": 65.2,
+      "detectedLicense": "apache-2.0",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "gpt-oss:120b",
+      "mlxRepo": "mlx-community/gpt-oss-120b-MXFP4-Q8",
+      "vllmFlag": "--tensor-parallel-size 1",
+      "ggufNote": "Native MXFP4 weights fit in ~63GB VRAM; blazing fast due to 5.1B active params."
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "groq",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "sglang",
+        "lm-studio",
+        "mlx",
+        "opencode",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Apache-2.0 sparse MoE reasoning model from OpenAI that runs fast on single 80GB GPU or 128GB Mac.",
+      "bestFor": [
+        "Private on-prem reasoning & analysis",
+        "Ultra-cheap API reasoning ($0.04/$0.17)",
+        "Fast MoE local inference on 96GB–128GB hardware"
+      ],
+      "tradeoffs": [
+        "Text-only (no vision/video)",
+        "131K context smaller than 1M peers"
+      ]
+    }
+  },
+  {
+    "id": "openai/gpt-oss-20b",
+    "name": "gpt-oss-20b",
+    "provider": "OpenAI",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "openai/gpt-oss-20b",
+    "huggingFaceId": "openai/gpt-oss-20b",
+    "officialUrl": "https://huggingface.co/openai/gpt-oss-20b",
+    "contextWindow": 131072,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 21,
+      "activeParamsB": 3.6,
+      "defaultPrecision": "MXFP4",
+      "kvCacheFactor": 0.4,
+      "notes": "Compact MoE designed to fit comfortably in 16GB VRAM / 24GB unified memory"
+    },
+    "pricing": {
+      "inputPer1M": 0.03,
+      "outputPer1M": 0.13,
+      "cachedInputPer1M": 0.01,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 73,
+      "reasoning": 77,
+      "finance": 72,
+      "video": 0,
+      "agentic": 74,
+      "multilingual": 74,
+      "metrics": {
+        "sweBenchVerified": 51,
+        "liveCodeBench": 63,
+        "gpqaDiamond": 69.5,
+        "aime": 78,
+        "finBench": 71,
+        "videoMME": null,
+        "arenaElo": 1350
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "OpenAI Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 5307766,
+      "likes": 5350,
+      "safetensorsSizeGB": 13.8,
+      "detectedLicense": "apache-2.0",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "gpt-oss:20b",
+      "mlxRepo": "mlx-community/gpt-oss-20b-MXFP4-Q8",
+      "vllmFlag": "--max-model-len 32768",
+      "ggufNote": "Needs only ~13GB VRAM in Q4/MXFP4 — ideal for 16GB GPUs and 24GB MacBooks."
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "together",
+        "deepinfra",
+        "groq",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "lm-studio",
+        "mlx",
+        "continue",
+        "opencode"
+      ]
+    },
+    "summary": {
+      "tagline": "Edge-ready Apache-2.0 MoE reasoning model that flies on 16GB consumer GPUs and laptops.",
+      "bestFor": [
+        "Offline laptop coding & math assistant",
+        "Privacy-first local agent loops",
+        "16GB GPU / 24GB MacBook setups"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Lower world knowledge than 70B+ models"
+      ]
+    }
+  }
+]

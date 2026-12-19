@@ -1,0 +1,90 @@
+[
+  {
+    "id": "x-ai/grok-4.7",
+    "name": "Grok 4.7",
+    "provider": "xAI",
+    "family": "Grok 4",
+    "releaseDate": "2026-09-21",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "x-ai/grok-4.7",
+    "huggingFaceId": null,
+    "officialUrl": "https://docs.x.ai/docs/models",
+    "contextWindow": 500000,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "High-reasoning flagship tuned for real-time analysis, math, and finance"
+    },
+    "pricing": {
+      "inputPer1M": 2,
+      "outputPer1M": 6,
+      "cachedInputPer1M": 0.5,
+      "source": "OpenRouter / xAI",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 91,
+      "reasoning": 94,
+      "finance": 93,
+      "video": 65,
+      "agentic": 90,
+      "multilingual": 89,
+      "metrics": {
+        "sweBenchVerified": 81,
+        "liveCodeBench": 84.8,
+        "gpqaDiamond": 86.2,
+        "aime": 94.5,
+        "finBench": 91,
+        "videoMME": 61,
+        "arenaElo": 1501
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "xAI Docs",
+        "Chatbot Arena",
+        "LiveCodeBench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "xai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Sharp quantitative reasoning and market/financial analysis at competitive $2/$6 pricing.",
+      "bestFor": [
+        "Financial market analysis & macro synthesis",
+        "Hard STEM & math reasoning",
+        "Direct, low-refusal technical debugging"
+      ],
+      "tradeoffs": [
+        "500K context smaller than 1M rivals",
+        "No native video input"
+      ]
+    }
+  }
+]

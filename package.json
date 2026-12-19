@@ -1,0 +1,32 @@
+{
+  "name": "llm-compass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source guide to open-weight & proprietary language models, task benchmarks, API costs, and local hardware sizing.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npm run db:build && vite",
+    "build": "npm run db:build && tsc -b && vite build",
+    "preview": "vite preview",
+    "db:validate": "node scripts/validate-db.mjs --check",
+    "db:build": "node scripts/validate-db.mjs",
+    "db:sync": "node scripts/sync-metadata.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

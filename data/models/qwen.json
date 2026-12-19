@@ -1,0 +1,306 @@
+[
+  {
+    "id": "qwen/qwen4-max",
+    "name": "Qwen4 Max",
+    "provider": "Qwen",
+    "family": "Qwen 4",
+    "releaseDate": "2026-11-16",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "qwen/qwen4-max",
+    "huggingFaceId": null,
+    "officialUrl": "https://qwenlm.github.io",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Flagship multilingual & video-capable commercial Qwen"
+    },
+    "pricing": {
+      "inputPer1M": 1.425,
+      "outputPer1M": 4.275,
+      "cachedInputPer1M": 0.35,
+      "source": "OpenRouter / Alibaba",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 92,
+      "reasoning": 93,
+      "finance": 92,
+      "video": 92,
+      "agentic": 91,
+      "multilingual": 96,
+      "metrics": {
+        "sweBenchVerified": 82.5,
+        "liveCodeBench": 85.4,
+        "gpqaDiamond": 85,
+        "aime": 93,
+        "finBench": 89.8,
+        "videoMME": 86.2,
+        "arenaElo": 1504
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Qwen Technical Blog",
+        "Video-MME",
+        "LiveCodeBench"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "alibaba-dashscope",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Strong all-round video + coding flagship at a fraction of US frontier pricing.",
+      "bestFor": [
+        "Multilingual & CJK/global enterprise apps",
+        "Video + document multimodal analysis",
+        "Cost-conscious frontier workloads"
+      ],
+      "tradeoffs": [
+        "Closed commercial API only"
+      ]
+    }
+  },
+  {
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen4 35B A3B",
+    "provider": "Qwen",
+    "family": "Qwen 4",
+    "releaseDate": "2026-12-04",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "qwen/qwen4-35b-a3b",
+    "huggingFaceId": "Qwen/Qwen4-35B-A3B",
+    "officialUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 35,
+      "activeParamsB": 3,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.4,
+      "notes": "Only 3B active parameters with native video, image, and 1M context!"
+    },
+    "pricing": {
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.15,
+      "cachedInputPer1M": 0.01,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 85,
+      "reasoning": 86,
+      "finance": 83,
+      "video": 86,
+      "agentic": 85,
+      "multilingual": 91,
+      "metrics": {
+        "sweBenchVerified": 69.5,
+        "liveCodeBench": 77.2,
+        "gpqaDiamond": 76.5,
+        "aime": 86,
+        "finBench": 81.2,
+        "videoMME": 81.5,
+        "arenaElo": 1448
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Qwen4 Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 403520,
+      "likes": 10636,
+      "safetensorsSizeGB": 113.6,
+      "detectedLicense": "apache-2.0",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "qwen4:35b-a3b",
+      "mlxRepo": "mlx-community/Qwen4-35B-A3B-4bit",
+      "vllmFlag": "--max-model-len 131072",
+      "ggufNote": "The king of local hardware: ~21GB in Q4_K_M and 3B active params = 100+ tok/s on RTX 4090 / 60+ tok/s on Mac 48GB!"
+    },
+    "ecosystem": {
+      "providers": [
+        "alibaba-dashscope",
+        "openrouter",
+        "together",
+        "deepinfra",
+        "fireworks",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "sglang",
+        "lm-studio",
+        "mlx",
+        "opencode",
+        "continue",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "The ultimate local open-weight model: Apache-2.0, 1M context, native video, and 3B active MoE speed.",
+      "bestFor": [
+        "24GB GPU (RTX 4090) & 32–48GB MacBook local power users",
+        "Local video + screen understanding",
+        "Ultra-cheap API pipelines ($0.02/$0.15)"
+      ],
+      "tradeoffs": [
+        "Needs Q4/IQ4 to stay under 24GB with long context"
+      ]
+    }
+  },
+  {
+    "id": "qwen/qwen3-coder-next",
+    "name": "Qwen3 Coder Next",
+    "provider": "Qwen",
+    "family": "Qwen 3 Coder",
+    "releaseDate": "2026-02-04",
+    "openWeight": true,
+    "license": "Apache-2.0",
+    "status": "active",
+    "openRouterId": "qwen/qwen3-coder-next",
+    "huggingFaceId": "Qwen/Qwen3-Coder-Next",
+    "officialUrl": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 80,
+      "activeParamsB": 3,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.4,
+      "notes": "Hybrid linear-attention MoE tuned specifically for coding agents and repository edits"
+    },
+    "pricing": {
+      "inputPer1M": 0.12,
+      "outputPer1M": 0.8,
+      "cachedInputPer1M": 0.03,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 89,
+      "reasoning": 83,
+      "finance": 76,
+      "video": 0,
+      "agentic": 88,
+      "multilingual": 82,
+      "metrics": {
+        "sweBenchVerified": 76.4,
+        "liveCodeBench": 81,
+        "gpqaDiamond": 74,
+        "aime": 80.5,
+        "finBench": 74.5,
+        "videoMME": null,
+        "arenaElo": 1440
+      },
+      "methodology": "Composite normalized 0–100 index across coding evals",
+      "sources": [
+        "Qwen Coder Release",
+        "SWE-bench",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 374232,
+      "likes": 1772,
+      "safetensorsSizeGB": 159.4,
+      "detectedLicense": "apache-2.0",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "qwen3-coder-next",
+      "mlxRepo": "mlx-community/Qwen3-Coder-Next-4bit",
+      "vllmFlag": "--tensor-parallel-size 2",
+      "ggufNote": "80B total / 3B active: fits in 64GB Dual GPU or 64–128GB Mac at lightning speed!"
+    },
+    "ecosystem": {
+      "providers": [
+        "alibaba-dashscope",
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cline",
+        "aider",
+        "continue",
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "lm-studio",
+        "mlx"
+      ]
+    },
+    "summary": {
+      "tagline": "Purpose-built Apache-2.0 coding MoE with 3B active speed for local & private dev teams.",
+      "bestFor": [
+        "Private air-gapped coding agents (OpenCode / Aider / Cline)",
+        "Fast multi-file code generation on 64–128GB local rigs",
+        "Low-cost automated test suites"
+      ],
+      "tradeoffs": [
+        "Text-only",
+        "Specialized for code rather than general creative writing"
+      ]
+    }
+  }
+]

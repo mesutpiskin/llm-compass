@@ -1,0 +1,16 @@
+[
+  { "id": "claude-code", "name": "Claude Code", "category": "coding-agent", "url": "https://docs.anthropic.com/en/docs/claude-code" },
+  { "id": "codex-cli", "name": "Codex CLI", "category": "coding-agent", "url": "https://github.com/openai/codex" },
+  { "id": "opencode", "name": "OpenCode", "category": "coding-agent", "url": "https://opencode.ai" },
+  { "id": "cursor", "name": "Cursor", "category": "ide", "url": "https://cursor.com" },
+  { "id": "cline", "name": "Cline", "category": "ide", "url": "https://cline.bot" },
+  { "id": "aider", "name": "Aider", "category": "coding-agent", "url": "https://aider.chat" },
+  { "id": "continue", "name": "Continue", "category": "ide", "url": "https://continue.dev" },
+  { "id": "ollama", "name": "Ollama", "category": "local-engine", "url": "https://ollama.com" },
+  { "id": "llama-cpp", "name": "llama.cpp", "category": "local-engine", "url": "https://github.com/ggml-org/llama.cpp" },
+  { "id": "vllm", "name": "vLLM", "category": "local-engine", "url": "https://docs.vllm.ai" },
+  { "id": "sglang", "name": "SGLang", "category": "local-engine", "url": "https://github.com/sgl-project/sglang" },
+  { "id": "lm-studio", "name": "LM Studio", "category": "local-engine", "url": "https://lmstudio.ai" },
+  { "id": "mlx", "name": "Apple MLX", "category": "local-engine", "url": "https://github.com/ml-explore/mlx-lm" },
+  { "id": "litellm", "name": "LiteLLM", "category": "gateway", "url": "https://docs.litellm.ai" }
+]

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "meta-llama/llama-4-maverick",
+    "name": "Llama 4 Maverick",
+    "provider": "Meta",
+    "family": "Llama 4",
+    "releaseDate": "2025-04-05",
+    "openWeight": true,
+    "license": "Llama 4 Community",
+    "status": "active",
+    "openRouterId": "meta-llama/llama-4-maverick",
+    "huggingFaceId": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "officialUrl": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "contextWindow": 524288,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 400,
+      "activeParamsB": 17,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.5,
+      "notes": "128-expert MoE (400B total / 17B active) with native multimodal vision"
+    },
+    "pricing": {
+      "inputPer1M": 0.35,
+      "outputPer1M": 1,
+      "cachedInputPer1M": 0.1,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 82,
+      "reasoning": 81,
+      "finance": 80,
+      "video": 64,
+      "agentic": 80,
+      "multilingual": 86,
+      "metrics": {
+        "sweBenchVerified": 62,
+        "liveCodeBench": 71,
+        "gpqaDiamond": 71.5,
+        "aime": 76,
+        "finBench": 78,
+        "videoMME": 60,
+        "arenaElo": 1417
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Meta Llama 4 Blog",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 20348,
+      "likes": 538,
+      "safetensorsSizeGB": 803.2,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "llama4:maverick",
+      "mlxRepo": "mlx-community/Llama-4-Maverick-17B-128E-Instruct-4bit",
+      "vllmFlag": "--tensor-parallel-size 8",
+      "ggufNote": "400B total needs ~240GB in Q4_K_M (Mac Studio 512GB or 4x H100)."
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "groq",
+        "aws-bedrock",
+        "azure-ai",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "sglang",
+        "mlx",
+        "litellm",
+        "continue"
+      ]
+    },
+    "summary": {
+      "tagline": "Widely supported multimodal MoE with huge ecosystem support across Groq, Bedrock, and Together.",
+      "bestFor": [
+        "Ultra-fast hosted inference on Groq/Fireworks",
+        "Enterprise cloud compliance (Bedrock/Azure)",
+        "General multimodal chat"
+      ],
+      "tradeoffs": [
+        "Outpaced on hard coding by newer DeepSeek/Qwen4/GLM-5 models"
+      ]
+    }
+  },
+  {
+    "id": "meta-llama/llama-4-scout",
+    "name": "Llama 4 Scout",
+    "provider": "Meta",
+    "family": "Llama 4",
+    "releaseDate": "2025-04-05",
+    "openWeight": true,
+    "license": "Llama 4 Community",
+    "status": "active",
+    "openRouterId": "meta-llama/llama-4-scout",
+    "huggingFaceId": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "officialUrl": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "contextWindow": 1310720,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 109,
+      "activeParamsB": 17,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.5,
+      "notes": "16-expert MoE (109B total / 17B active) designed for ultra-long context on a single H100"
+    },
+    "pricing": {
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.3,
+      "cachedInputPer1M": 0.03,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 76,
+      "reasoning": 76,
+      "finance": 77,
+      "video": 60,
+      "agentic": 75,
+      "multilingual": 82,
+      "metrics": {
+        "sweBenchVerified": 54,
+        "liveCodeBench": 63,
+        "gpqaDiamond": 65,
+        "aime": 68,
+        "finBench": 75,
+        "videoMME": 56,
+        "arenaElo": 1378
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Meta Llama 4 Blog",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 97363,
+      "likes": 1415,
+      "safetensorsSizeGB": 217.3,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "llama4:scout",
+      "mlxRepo": "mlx-community/Llama-4-Scout-17B-16E-Instruct-4bit",
+      "vllmFlag": "--tensor-parallel-size 1 --quantization fp8",
+      "ggufNote": "Fits on 1x H100 (80GB) or Mac M4 Max (128GB) in Q4_K_M (~65GB)."
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "groq",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "sglang",
+        "lm-studio",
+        "mlx",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "1.3M-context open-weight multimodal MoE built for long-document retrieval on a single H100 or 128GB Mac.",
+      "bestFor": [
+        "Massive PDF/log summarization",
+        "Single-H100 long-context self-hosting",
+        "Fast Groq hosted pipelines"
+      ],
+      "tradeoffs": [
+        "Weaker on complex algorithmic coding than Qwen4/DeepSeek"
+      ]
+    }
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "name": "Llama 3.3 70B Instruct",
+    "provider": "Meta",
+    "family": "Llama 3",
+    "releaseDate": "2024-12-06",
+    "openWeight": true,
+    "license": "Llama 3.3 Community",
+    "status": "active",
+    "openRouterId": "meta-llama/llama-3.3-70b-instruct",
+    "huggingFaceId": "meta-llama/Llama-3.3-70B-Instruct",
+    "officialUrl": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+    "contextWindow": 131072,
+    "maxOutputTokens": 16384,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "dense",
+      "totalParamsB": 70,
+      "activeParamsB": 70,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.65,
+      "notes": "Battle-tested dense 70B architecture with universal GGUF/vLLM/LoRA tooling"
+    },
+    "pricing": {
+      "inputPer1M": 0.59,
+      "outputPer1M": 0.79,
+      "cachedInputPer1M": null,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 74,
+      "reasoning": 74,
+      "finance": 75,
+      "video": 0,
+      "agentic": 73,
+      "multilingual": 81,
+      "metrics": {
+        "sweBenchVerified": 49,
+        "liveCodeBench": 59,
+        "gpqaDiamond": 62,
+        "aime": 62,
+        "finBench": 73,
+        "videoMME": null,
+        "arenaElo": 1358
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Meta Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 361059,
+      "likes": 3208,
+      "safetensorsSizeGB": 141.1,
+      "detectedLicense": "llama3.3",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "llama3.3:70b",
+      "mlxRepo": "mlx-community/Llama-3.3-70B-Instruct-4bit",
+      "vllmFlag": "--tensor-parallel-size 2",
+      "ggufNote": "Classic 70B reference point: ~42GB in Q4_K_M (runs on Mac 64–128GB or Dual RTX 4090/5090)."
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "together",
+        "fireworks",
+        "deepinfra",
+        "groq",
+        "aws-bedrock",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "sglang",
+        "lm-studio",
+        "mlx",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "The battle-tested dense 70B baseline for custom fine-tuning, LoRA pipelines, and Groq ultra-low latency.",
+      "bestFor": [
+        "Fine-tuning & domain LoRA adapters",
+        "Universal compatibility with every inference engine",
+        "Baseline comparison vs modern MoE models"
+      ],
+      "tradeoffs": [
+        "Dense 70B is slower locally than modern MoE models",
+        "Text-only"
+      ]
+    }
+  }
+]

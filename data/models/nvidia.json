@@ -1,0 +1,205 @@
+[
+  {
+    "id": "nvidia/nemotron-3.5-super-vl",
+    "name": "Nemotron 3.5 Super VL",
+    "provider": "NVIDIA",
+    "family": "Nemotron 3.5",
+    "releaseDate": "2026-10-15",
+    "openWeight": true,
+    "license": "NVIDIA Open Model",
+    "status": "active",
+    "openRouterId": "nvidia/nemotron-3.5-super-vl",
+    "huggingFaceId": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "officialUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 120,
+      "activeParamsB": 12,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.4,
+      "notes": "Hybrid Mamba-Transformer MoE (120B/12B) with native video & 1M context"
+    },
+    "pricing": {
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.47,
+      "cachedInputPer1M": 0.04,
+      "source": "OpenRouter / NVIDIA",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 86,
+      "reasoning": 87,
+      "finance": 86,
+      "video": 89,
+      "agentic": 86,
+      "multilingual": 86,
+      "metrics": {
+        "sweBenchVerified": 72.5,
+        "liveCodeBench": 78,
+        "gpqaDiamond": 78.5,
+        "aime": 86.5,
+        "finBench": 84,
+        "videoMME": 84.2,
+        "arenaElo": 1462
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "NVIDIA Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 77570,
+      "likes": 153,
+      "safetensorsSizeGB": 248.9,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "nemotron-3.5:120b",
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 2 --quantization fp8",
+      "ggufNote": "120B/12B fits on 1x H100 (80GB), RTX PRO 6000 (96GB), or Mac M4 Max 128GB in Q4_K_M (~72GB)."
+    },
+    "ecosystem": {
+      "providers": [
+        "nvidia-nim",
+        "openrouter",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "opencode",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Enterprise-ready 120B/12B hybrid Mamba-MoE with native video, 1M context, and single-H100 fit.",
+      "bestFor": [
+        "Self-hosted video & document analytics on 1x H100 or 96GB workstation",
+        "Financial chart & report extraction",
+        "Low-cost multimodal API ($0.15/$0.47)"
+      ],
+      "tradeoffs": [
+        "Hybrid Mamba layers need up-to-date vLLM/llama.cpp builds"
+      ]
+    }
+  },
+  {
+    "id": "nvidia/nemotron-3.5-lightning",
+    "name": "Nemotron 3.5 Lightning",
+    "provider": "NVIDIA",
+    "family": "Nemotron 3.5",
+    "releaseDate": "2026-08-11",
+    "openWeight": true,
+    "license": "NVIDIA Open Model",
+    "status": "active",
+    "openRouterId": "nvidia/nemotron-3.5-lightning",
+    "huggingFaceId": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "officialUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 30,
+      "activeParamsB": 3,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.35,
+      "notes": "30B/3B hybrid Mamba-MoE engineered for extreme throughput on consumer GPUs"
+    },
+    "pricing": {
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.096,
+      "cachedInputPer1M": 0.005,
+      "source": "OpenRouter / NVIDIA",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 80,
+      "reasoning": 82,
+      "finance": 79,
+      "video": 0,
+      "agentic": 80,
+      "multilingual": 81,
+      "metrics": {
+        "sweBenchVerified": 60.5,
+        "liveCodeBench": 71,
+        "gpqaDiamond": 72,
+        "aime": 80,
+        "finBench": 77.5,
+        "videoMME": null,
+        "arenaElo": 1412
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "NVIDIA Model Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 148913,
+      "likes": 278,
+      "safetensorsSizeGB": 65.8,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "nemotron-3.5:30b",
+      "mlxRepo": null,
+      "vllmFlag": "--max-model-len 65536",
+      "ggufNote": "Needs only ~18GB VRAM in Q4_K_M — runs at 120+ tok/s on RTX 4090 and fits 24GB GPUs!"
+    },
+    "ecosystem": {
+      "providers": [
+        "nvidia-nim",
+        "openrouter",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "lm-studio",
+        "continue",
+        "opencode"
+      ]
+    },
+    "summary": {
+      "tagline": "Insanely fast 30B/3B open-weight local speedster ($0.02/$0.10 API) built for 24GB consumer GPUs.",
+      "bestFor": [
+        "Real-time local coding & chat on RTX 3090/4090/5090",
+        "Ultra-cheap batch extraction ($0.02/1M input)",
+        "High-concurrency self-hosted microservices"
+      ],
+      "tradeoffs": [
+        "Text-only"
+      ]
+    }
+  }
+]

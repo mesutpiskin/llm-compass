@@ -1,0 +1,22 @@
+[
+  { "id": "openai", "name": "OpenAI API", "type": "direct", "url": "https://platform.openai.com" },
+  { "id": "anthropic", "name": "Anthropic API", "type": "direct", "url": "https://console.anthropic.com" },
+  { "id": "google-ai", "name": "Google AI Studio", "type": "direct", "url": "https://aistudio.google.com" },
+  { "id": "vertex-ai", "name": "Google Vertex AI", "type": "cloud", "url": "https://cloud.google.com/vertex-ai" },
+  { "id": "aws-bedrock", "name": "AWS Bedrock", "type": "cloud", "url": "https://aws.amazon.com/bedrock" },
+  { "id": "azure-ai", "name": "Azure AI Foundry", "type": "cloud", "url": "https://ai.azure.com" },
+  { "id": "openrouter", "name": "OpenRouter", "type": "gateway", "url": "https://openrouter.ai" },
+  { "id": "deepseek", "name": "DeepSeek API", "type": "direct", "url": "https://platform.deepseek.com" },
+  { "id": "alibaba-dashscope", "name": "Alibaba Model Studio", "type": "direct", "url": "https://www.alibabacloud.com/product/modelstudio" },
+  { "id": "mistral", "name": "Mistral La Plateforme", "type": "direct", "url": "https://console.mistral.ai" },
+  { "id": "xai", "name": "xAI API", "type": "direct", "url": "https://console.x.ai" },
+  { "id": "z-ai", "name": "Z.ai Open Platform", "type": "direct", "url": "https://open.bigmodel.cn" },
+  { "id": "moonshot", "name": "Moonshot AI", "type": "direct", "url": "https://platform.moonshot.ai" },
+  { "id": "minimax", "name": "MiniMax API", "type": "direct", "url": "https://www.minimax.io" },
+  { "id": "nvidia-nim", "name": "NVIDIA NIM", "type": "cloud", "url": "https://build.nvidia.com" },
+  { "id": "together", "name": "Together AI", "type": "inference", "url": "https://www.together.ai" },
+  { "id": "fireworks", "name": "Fireworks AI", "type": "inference", "url": "https://fireworks.ai" },
+  { "id": "deepinfra", "name": "DeepInfra", "type": "inference", "url": "https://deepinfra.com" },
+  { "id": "groq", "name": "Groq", "type": "inference", "url": "https://groq.com" },
+  { "id": "self-hosted", "name": "Self-Hosted (Local / VPC)", "type": "local", "url": "https://huggingface.co" }
+]

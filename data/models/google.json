@@ -1,0 +1,475 @@
+[
+  {
+    "id": "google/gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google",
+    "family": "Gemini 4",
+    "releaseDate": "2026-11-10",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "google/gemini-4-carbon",
+    "huggingFaceId": null,
+    "officialUrl": "https://ai.google.dev/gemini-api/docs/models",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Natively multimodal flagship with video, audio, and 1M context"
+    },
+    "pricing": {
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 1,
+      "source": "OpenRouter / Google AI",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 94,
+      "reasoning": 96,
+      "finance": 94,
+      "video": 98,
+      "agentic": 93,
+      "multilingual": 97,
+      "metrics": {
+        "sweBenchVerified": 84.8,
+        "liveCodeBench": 87.9,
+        "gpqaDiamond": 88.6,
+        "aime": 95.8,
+        "finBench": 91.2,
+        "videoMME": 91.4,
+        "arenaElo": 1524
+      },
+      "methodology": "Composite normalized 0–100 index across public evals & multimodal suites",
+      "sources": [
+        "Google DeepMind Technical Report",
+        "Video-MME",
+        "Chatbot Arena"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "google-ai",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Unmatched native video, audio, and 1M-context multimodal reasoning flagship.",
+      "bestFor": [
+        "Long video & lecture/meeting understanding",
+        "Multilingual & scientific deep reasoning",
+        "Massive PDF + chart financial decks"
+      ],
+      "tradeoffs": [
+        "Premium API cost ($4/$20)"
+      ]
+    }
+  },
+  {
+    "id": "google/gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "provider": "Google",
+    "family": "Gemini 4",
+    "releaseDate": "2026-11-18",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "google/gemini-4-neon",
+    "huggingFaceId": null,
+    "officialUrl": "https://ai.google.dev/gemini-api/docs/models",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Fast high-intelligence multimodal tier"
+    },
+    "pricing": {
+      "inputPer1M": 3,
+      "outputPer1M": 15,
+      "cachedInputPer1M": 0.75,
+      "source": "OpenRouter / Google AI",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 92,
+      "reasoning": 93,
+      "finance": 91,
+      "video": 95,
+      "agentic": 91,
+      "multilingual": 95,
+      "metrics": {
+        "sweBenchVerified": 82,
+        "liveCodeBench": 85.1,
+        "gpqaDiamond": 85.5,
+        "aime": 92.4,
+        "finBench": 88.9,
+        "videoMME": 88.5,
+        "arenaElo": 1505
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Google AI Docs",
+        "Video-MME"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "google-ai",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Balanced native multimodal model excelling at video, audio, and full-stack coding.",
+      "bestFor": [
+        "Video + audio media pipelines",
+        "Frontend UI debugging from screen recordings",
+        "Cross-lingual research"
+      ],
+      "tradeoffs": [
+        "Higher cost than Helium for routine tasks"
+      ]
+    }
+  },
+  {
+    "id": "google/gemini-helium",
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "family": "Gemini 4",
+    "releaseDate": "2026-12-18",
+    "openWeight": false,
+    "license": "Proprietary",
+    "status": "active",
+    "openRouterId": "google/gemini-helium",
+    "huggingFaceId": null,
+    "officialUrl": "https://ai.google.dev/gemini-api/docs/models",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "file"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "proprietary",
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "notes": "Fast cost-efficient multimodal workhorse"
+    },
+    "pricing": {
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "cachedInputPer1M": 0.375,
+      "source": "OpenRouter / Google AI",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 89,
+      "reasoning": 89,
+      "finance": 88,
+      "video": 93,
+      "agentic": 89,
+      "multilingual": 93,
+      "metrics": {
+        "sweBenchVerified": 79.2,
+        "liveCodeBench": 82,
+        "gpqaDiamond": 82.1,
+        "aime": 88.5,
+        "finBench": 86,
+        "videoMME": 86.8,
+        "arenaElo": 1485
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Google AI Docs",
+        "Video-MME"
+      ]
+    },
+    "huggingFaceStats": null,
+    "localRuntime": null,
+    "ecosystem": {
+      "providers": [
+        "google-ai",
+        "vertex-ai",
+        "openrouter"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "continue",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Best price-to-performance proprietary model for video, audio, and 1M-context multimodal apps.",
+      "bestFor": [
+        "Production video indexing & QA",
+        "Real-time voice + screen assistants",
+        "Large document batch processing"
+      ],
+      "tradeoffs": [
+        "Slightly behind Carbon/Opus on hardest coding edge cases"
+      ]
+    }
+  },
+  {
+    "id": "google/gemma-4-31b-it",
+    "name": "Gemma 4 31B Instruct",
+    "provider": "Google",
+    "family": "Gemma 4",
+    "releaseDate": "2026-04-02",
+    "openWeight": true,
+    "license": "Gemma License",
+    "status": "active",
+    "openRouterId": "google/gemma-4-31b-it",
+    "huggingFaceId": "google/gemma-4-31B-it",
+    "officialUrl": "https://huggingface.co/google/gemma-4-31B-it",
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "dense",
+      "totalParamsB": 31,
+      "activeParamsB": 31,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.65,
+      "notes": "Dense 31B multimodal open-weight model with strong multilingual & vision quality"
+    },
+    "pricing": {
+      "inputPer1M": 0.2,
+      "outputPer1M": 0.4,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 80,
+      "reasoning": 82,
+      "finance": 79,
+      "video": 68,
+      "agentic": 78,
+      "multilingual": 89,
+      "metrics": {
+        "sweBenchVerified": 58,
+        "liveCodeBench": 68.5,
+        "gpqaDiamond": 72,
+        "aime": 78,
+        "finBench": 77.5,
+        "videoMME": 64,
+        "arenaElo": 1418
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Google Gemma 4 Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 5013511,
+      "likes": 4506,
+      "safetensorsSizeGB": 62.5,
+      "detectedLicense": "apache-2.0",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "gemma4:31b",
+      "mlxRepo": "mlx-community/gemma-4-31b-it-4bit",
+      "vllmFlag": "--max-model-len 65536",
+      "ggufNote": "Fits on a single 24GB GPU (RTX 3090/4090) in Q4_K_M (~19GB) or 48GB Mac in Q8_0."
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "deepinfra",
+        "together",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "lm-studio",
+        "mlx",
+        "continue",
+        "opencode"
+      ]
+    },
+    "summary": {
+      "tagline": "Best dense 31B local open-weight model for multilingual text, vision, and 24GB single-GPU rigs.",
+      "bestFor": [
+        "Single 24GB GPU / 48GB MacBook Pro local setups",
+        "Multilingual (incl. Turkish, EU, CJK) private assistants",
+        "Document OCR & image understanding"
+      ],
+      "tradeoffs": [
+        "Dense 31B generates slower than MoE peers on bandwidth-limited Macs"
+      ]
+    }
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it",
+    "name": "Gemma 4 26B A4B",
+    "provider": "Google",
+    "family": "Gemma 4",
+    "releaseDate": "2026-04-03",
+    "openWeight": true,
+    "license": "Gemma License",
+    "status": "active",
+    "openRouterId": "google/gemma-4-26b-a4b-it",
+    "huggingFaceId": "google/gemma-4-26B-A4B-it",
+    "officialUrl": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 26,
+      "activeParamsB": 4,
+      "defaultPrecision": "BF16",
+      "kvCacheFactor": 0.45,
+      "notes": "Ultra-fast sparse MoE (4B active) for laptops and consumer GPUs"
+    },
+    "pricing": {
+      "inputPer1M": 0.0562,
+      "outputPer1M": 0.1688,
+      "cachedInputPer1M": 0.02,
+      "source": "OpenRouter",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 77,
+      "reasoning": 78,
+      "finance": 75,
+      "video": 64,
+      "agentic": 76,
+      "multilingual": 86,
+      "metrics": {
+        "sweBenchVerified": 53,
+        "liveCodeBench": 65,
+        "gpqaDiamond": 68,
+        "aime": 73,
+        "finBench": 74,
+        "videoMME": 60,
+        "arenaElo": 1392
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Google Gemma 4 Card",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 3041453,
+      "likes": 1938,
+      "safetensorsSizeGB": 51.6,
+      "detectedLicense": "apache-2.0",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": "gemma4:26b",
+      "mlxRepo": "mlx-community/gemma-4-26b-a4b-it-4bit",
+      "vllmFlag": "--max-model-len 65536",
+      "ggufNote": "Only 4B active params means 90–150+ tok/s on RTX 4090 and 45+ tok/s on Mac M4 24GB!"
+    },
+    "ecosystem": {
+      "providers": [
+        "openrouter",
+        "deepinfra",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "ollama",
+        "llama-cpp",
+        "vllm",
+        "lm-studio",
+        "mlx",
+        "continue",
+        "opencode"
+      ]
+    },
+    "summary": {
+      "tagline": "Super-fast laptop & 16–24GB GPU MoE model with vision and 262K context.",
+      "bestFor": [
+        "MacBook Air/Pro 24GB daily offline assistant",
+        "Fast local IDE autocomplete & chat",
+        "Low-cost multimodal extraction ($0.06/$0.17)"
+      ],
+      "tradeoffs": [
+        "Slightly less reasoning depth than dense 31B or Qwen4 35B"
+      ]
+    }
+  }
+]

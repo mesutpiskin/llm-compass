@@ -1,0 +1,211 @@
+[
+  {
+    "id": "moonshotai/kimi-k3.1-pro",
+    "name": "Kimi K3.1 Pro",
+    "provider": "MoonshotAI",
+    "family": "Kimi K3",
+    "releaseDate": "2026-10-23",
+    "openWeight": true,
+    "license": "Modified MIT",
+    "status": "active",
+    "openRouterId": "moonshotai/kimi-k3.1-pro",
+    "huggingFaceId": "moonshotai/Kimi-K3.1-Pro",
+    "officialUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 1000,
+      "activeParamsB": 32,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.35,
+      "notes": "1T-parameter sparse MoE (32B active) with Muon optimizer & native video"
+    },
+    "pricing": {
+      "inputPer1M": 0.207,
+      "outputPer1M": 8.1,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter / Moonshot",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 93,
+      "reasoning": 94,
+      "finance": 92,
+      "video": 89,
+      "agentic": 94,
+      "multilingual": 92,
+      "metrics": {
+        "sweBenchVerified": 83.8,
+        "liveCodeBench": 86,
+        "gpqaDiamond": 86.4,
+        "aime": 94,
+        "finBench": 89.5,
+        "videoMME": 84,
+        "arenaElo": 1506
+      },
+      "methodology": "Composite normalized 0–100 index across public evals",
+      "sources": [
+        "Moonshot AI",
+        "Hugging Face"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 177173,
+      "likes": 2403,
+      "safetensorsSizeGB": 1561.4,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "FP8",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 8 --quantization fp8",
+      "ggufNote": "1T scale requires 8x H200 (1.1TB) in FP8 or INT4 multi-node serving."
+    },
+    "ecosystem": {
+      "providers": [
+        "moonshot",
+        "openrouter",
+        "together",
+        "fireworks",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Frontier 1T open-weight agentic & video MoE with ultra-cheap $0.21/1M input pricing.",
+      "bestFor": [
+        "Massive input-heavy RAG, finance filings & repo digestion",
+        "Complex autonomous tool use",
+        "Multimodal video + code reasoning"
+      ],
+      "tradeoffs": [
+        "High output token ratio ($8.10/1M)",
+        "Cluster-only self-hosting"
+      ]
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k2.7-code",
+    "name": "Kimi K2.7 Code",
+    "provider": "MoonshotAI",
+    "family": "Kimi K2",
+    "releaseDate": "2026-06-12",
+    "openWeight": true,
+    "license": "Modified MIT",
+    "status": "active",
+    "openRouterId": "moonshotai/kimi-k2.7-code",
+    "huggingFaceId": "moonshotai/Kimi-K2.7-Code",
+    "officialUrl": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "architecture": {
+      "type": "moe",
+      "totalParamsB": 256,
+      "activeParamsB": 16,
+      "defaultPrecision": "FP8",
+      "kvCacheFactor": 0.4,
+      "notes": "Coding-specialized MoE tuned for agentic tool execution & diff editing"
+    },
+    "pricing": {
+      "inputPer1M": 0.63,
+      "outputPer1M": 3.5,
+      "cachedInputPer1M": 0.15,
+      "source": "OpenRouter / Moonshot",
+      "updatedAt": "2026-12-19"
+    },
+    "benchmarks": {
+      "coding": 91,
+      "reasoning": 86,
+      "finance": 81,
+      "video": 55,
+      "agentic": 91,
+      "multilingual": 86,
+      "metrics": {
+        "sweBenchVerified": 80.2,
+        "liveCodeBench": 83.5,
+        "gpqaDiamond": 78,
+        "aime": 85,
+        "finBench": 79,
+        "videoMME": 52,
+        "arenaElo": 1465
+      },
+      "methodology": "Composite normalized 0–100 index across coding evals",
+      "sources": [
+        "Moonshot AI",
+        "SWE-bench"
+      ]
+    },
+    "huggingFaceStats": {
+      "downloads": 76003,
+      "likes": 1419,
+      "safetensorsSizeGB": 595.2,
+      "detectedLicense": "other",
+      "syncedAt": "2026-12-19"
+    },
+    "localRuntime": {
+      "recommendedQuant": "Q4_K_M",
+      "ollamaTag": null,
+      "mlxRepo": null,
+      "vllmFlag": "--tensor-parallel-size 4 --quantization fp8",
+      "ggufNote": "256B MoE runs in Q4_K_M (~154GB) on 4x H100 or Mac Studio 512GB."
+    },
+    "ecosystem": {
+      "providers": [
+        "moonshot",
+        "openrouter",
+        "fireworks",
+        "self-hosted"
+      ],
+      "harnesses": [
+        "opencode",
+        "cursor",
+        "cline",
+        "aider",
+        "vllm",
+        "sglang",
+        "litellm"
+      ]
+    },
+    "summary": {
+      "tagline": "Dedicated open-weight coding specialist built for diff accuracy and multi-step terminal agents.",
+      "bestFor": [
+        "Autonomous coding harnesses (OpenCode / Cline / Aider)",
+        "Frontend visual debugging with image input",
+        "Dedicated enterprise coding clusters"
+      ],
+      "tradeoffs": [
+        "262K context smaller than 1M peers"
+      ]
+    }
+  }
+]
