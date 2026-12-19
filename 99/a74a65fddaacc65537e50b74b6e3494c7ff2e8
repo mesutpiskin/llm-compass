@@ -1,0 +1,21 @@
+.gitignore
+  s_ccad146c036b18::t_74a45df47be809 6
+data/models/anthropic.json
+  s_ccad146c036b18::t_e668e1ad412a35 2-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "99a74a65fddaacc65537e50b74b6e3494c7ff2e8",
+  "prompts": {},
+  "sessions": {
+    "s_ccad146c036b18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28da8-1750-7612-a318-963c93602218",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Pişkin <mesutpiskin@outlook.com>"
+    }
+  }
+}
