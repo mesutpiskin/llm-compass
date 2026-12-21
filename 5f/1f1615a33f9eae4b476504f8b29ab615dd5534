@@ -1,0 +1,25 @@
+src/components/QuickPicker.tsx
+  s_ccad146c036b18::t_7a3eaae598f998 6,67-72,144-145,176-177,180,182
+src/i18n/locales/en.json
+  s_ccad146c036b18::t_29fe51c21b31d0 95,102,130-131
+src/i18n/locales/tr.json
+  s_ccad146c036b18::t_b14e55fdde1ffe 95,101-102,130-131
+src/lib/eli5.ts
+  s_ccad146c036b18::t_ae0e68a4d003a9 71,92,94-100,102-110,112-119,123,126-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5f1f1615a33f9eae4b476504f8b29ab615dd5534",
+  "prompts": {},
+  "sessions": {
+    "s_ccad146c036b18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28da8-1750-7612-a318-963c93602218",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Pişkin <mesutpiskin@outlook.com>"
+    }
+  }
+}
