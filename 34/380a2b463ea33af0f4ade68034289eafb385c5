@@ -1,0 +1,37 @@
+src/App.tsx
+  s_ccad146c036b18::t_e8dddfc50c9cc3 5,10,25-29,39-42,49-53,140-157,167-173,176-183,197,204,209,247-256
+src/components/GraphicsContestCanvas.tsx
+  s_ccad146c036b18::t_29b1e7d5c4b561 1-296
+src/components/Header.tsx
+  s_ccad146c036b18::t_80ac531328fc0b 1,7-9,12-18,23,32,39-77,108,120-122
+src/components/ModelTable.tsx
+  s_ccad146c036b18::t_e15f3cd4207aa4 10,14-18,38,43,80,85,91,135-137,168,206,228-242,247,252,261-279,283-290,292-301,303,322-326,342-356
+src/components/QuickPicker.tsx
+  s_ccad146c036b18::t_2b09090e9acf92 1-190
+src/components/VersusArenaModal.tsx
+  s_ccad146c036b18::t_a52d80d9220d5f 1-613
+src/i18n/locales/en.json
+  s_ccad146c036b18::t_c89a3cf5c90087 90-130
+src/i18n/locales/tr.json
+  s_ccad146c036b18::t_8749c8c3722eb3 90-130
+src/index.css
+  s_ccad146c036b18::t_ff661168adb032 24-54
+src/lib/eli5.ts
+  s_ccad146c036b18::t_6bd93a3e5f3b93 1-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "34380a2b463ea33af0f4ade68034289eafb385c5",
+  "prompts": {},
+  "sessions": {
+    "s_ccad146c036b18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28da8-1750-7612-a318-963c93602218",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Mesut Pişkin <mesutpiskin@outlook.com>"
+    }
+  }
+}
