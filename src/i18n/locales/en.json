@@ -92,14 +92,14 @@
   "nav.modeGeek": "Geek",
   "nav.vsArena": "VS Arena",
   "wizard.title": "Pick a model in 10 seconds",
-  "wizard.subtitle": "Choose what you are building — we'll show the best overall, best bargain, and best free local pick.",
+  "wizard.subtitle": "Choose what you are building — we'll show the best overall, price/performance sweet spot, cheapest capable, and best free local pick.",
   "wizard.goalCoding": "Build Apps & Games",
   "wizard.goalFinance": "Finance & PDFs",
   "wizard.goalVideo": "Watch Video & Vision",
   "wizard.goalLocal": "Run Free on My PC",
   "wizard.goalBudget": "Cheapest Bulk API",
   "wizard.bestOverall": "Best Overall",
-  "wizard.bestValue": "Best Bargain",
+  "wizard.bestValue": "Price / Performance",
   "wizard.bestLocal": "Best Local / Free",
   "wizard.pitInRing": "Fight in VS Ring",
   "wizard.hide": "Hide",
@@ -127,5 +127,6 @@
   "arena.speedSubtitle": "Real-time token stream speed race on selected hardware (or hosted API speed for closed models).",
   "arena.tokensPerDollar": "Tokens per $10",
   "arena.cheaperBy": "{x}x cheaper",
-  "arena.vsButton": "VS Ring"
+  "arena.vsButton": "VS Ring",
+  "wizard.cheapest": "Cheapest Capable"
 }

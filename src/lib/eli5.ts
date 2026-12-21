@@ -68,6 +68,7 @@ export type WizardGoal = "coding" | "finance" | "video" | "local" | "budget";
 export interface WizardRecommendation {
   bestOverall: ModelRecord;
   bestValue: ModelRecord;
+  cheapest: ModelRecord;
   bestLocal: ModelRecord;
 }
 
@@ -88,19 +89,43 @@ export function getWizardRecommendations(
     return getOverallScore(m);
   };
 
+  // 1. Best Overall (pure top capability for the goal)
   const sortedAll = [...models].sort((a, b) => scoreForGoal(b) - scoreForGoal(a));
-  const sortedValue = [...models].sort(
+  const bestOverall = sortedAll[0];
+
+  // 2. Price / Performance (sweet spot: strong capability >= 82 with low blended cost)
+  const minSweetSpot = goal === "video" ? 80 : 84;
+  const sweetPool = models.filter((m) => scoreForGoal(m) >= minSweetSpot && m.id !== bestOverall.id);
+  const valuePool = sweetPool.length ? sweetPool : models;
+  const sortedValue = [...valuePool].sort(
     (a, b) =>
-      scoreForGoal(b) / (1 + Math.log10(getBlendedCostPer1M(b) * 15 + 1) * 0.35) -
-      scoreForGoal(a) / (1 + Math.log10(getBlendedCostPer1M(a) * 15 + 1) * 0.35)
+      scoreForGoal(b) / (1 + Math.log10(getBlendedCostPer1M(b) * 18 + 1) * 0.32) -
+      scoreForGoal(a) / (1 + Math.log10(getBlendedCostPer1M(a) * 18 + 1) * 0.32)
   );
+  const bestValue = sortedValue[0];
+
+  // 3. Cheapest Capable (lowest API price among models that still perform solidly on the goal)
+  const minCapable = goal === "video" ? 75 : 75;
+  const cheapPool = models.filter(
+    (m) => scoreForGoal(m) >= minCapable && m.id !== bestOverall.id && m.id !== bestValue.id
+  );
+  const sortedCheapest = [...(cheapPool.length ? cheapPool : models)].sort((a, b) => {
+    const costDiff = getBlendedCostPer1M(a) - getBlendedCostPer1M(b);
+    if (Math.abs(costDiff) > 0.005) return costDiff;
+    return scoreForGoal(b) - scoreForGoal(a);
+  });
+  const cheapest = sortedCheapest[0];
+
+  // 4. Best Local / Free (best open-weight model fitting <= 38GB consumer/prosumer hardware)
   const sortedLocal = [...(openLocal.length ? openLocal : models.filter((m) => m.openWeight))].sort(
     (a, b) => scoreForGoal(b) - scoreForGoal(a)
   );
+  const bestLocal = sortedLocal[0];
 
   return {
-    bestOverall: sortedAll[0],
-    bestValue: sortedValue[0],
-    bestLocal: sortedLocal[0],
+    bestOverall,
+    bestValue,
+    cheapest,
+    bestLocal,
   };
 }

@@ -3,6 +3,7 @@ import {
   ChevronDown,
   ChevronUp,
   Code2,
+  Coins,
   Cpu,
   DollarSign,
   Film,
@@ -62,6 +63,12 @@ export function QuickPicker({
       icon: Sparkles,
       accent: "text-sky-600 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/50",
       model: recs.bestValue,
+    },
+    {
+      badge: t("wizard.cheapest"),
+      icon: Coins,
+      accent: "text-violet-600 dark:text-violet-400 bg-violet-50 dark:bg-violet-950/50",
+      model: recs.cheapest,
     },
     {
       badge: t("wizard.bestLocal"),
@@ -134,8 +141,8 @@ export function QuickPicker({
             ))}
           </div>
 
-          {/* 3 Instant Podium Cards */}
-          <div className="grid gap-3 md:grid-cols-3">
+          {/* 4 Instant Podium Cards */}
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {cards.map(({ badge, icon: Icon, accent, model }) => (
               <button
                 key={badge}
@@ -166,13 +173,13 @@ export function QuickPicker({
                   </p>
                 </div>
 
-                <div className="mt-2.5 flex items-center justify-between border-t border-zinc-200/60 pt-2 text-[11px] text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
-                  <span>
+                <div className="mt-2.5 flex items-center justify-between gap-2 border-t border-zinc-200/60 pt-2 text-[11px] text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
+                  <span className="truncate">
                     {simpleMode
                       ? getCostAnalogy(model, locale)
-                      : `${formatPrice(model.pricing.inputPer1M)} / ${formatPrice(model.pricing.outputPer1M)} per 1M`}
+                      : `${formatPrice(model.pricing.inputPer1M)} / ${formatPrice(model.pricing.outputPer1M)}`}
                   </span>
-                  <span className="font-medium text-zinc-700 dark:text-zinc-300">
+                  <span className="shrink-0 font-medium text-zinc-700 dark:text-zinc-300">
                     {model.openWeight
                       ? simpleMode
                         ? getHardwareAnalogy(model, locale).split("(")[0].trim()

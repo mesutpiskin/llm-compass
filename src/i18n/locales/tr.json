@@ -92,14 +92,14 @@
   "nav.modeGeek": "Geek",
   "nav.vsArena": "VS Ringi",
   "wizard.title": "10 saniyede doğru modeli seç",
-  "wizard.subtitle": "Ne yapmak istediğini seç — en iyi, en hesaplı ve bilgisayarda ücretsiz çalışan en iyi modeli anında çıkaralım.",
+  "wizard.subtitle": "Ne yapmak istediğini seç — en iyi, fiyat/performans, en ucuz ve PC'de ücretsiz çalışan en iyi modeli anında çıkaralım.",
   "wizard.goalCoding": "Uygulama & Oyun Yaz",
   "wizard.goalFinance": "Finans & PDF Analizi",
   "wizard.goalVideo": "Video & Görsel Anlama",
   "wizard.goalLocal": "PC'de Ücretsiz Çalıştır",
   "wizard.goalBudget": "En Ucuz Toplu API",
-  "wizard.bestOverall": "En Güçlü",
-  "wizard.bestValue": "En Hesaplı",
+  "wizard.bestOverall": "En İyi",
+  "wizard.bestValue": "Fiyat / Performans",
   "wizard.bestLocal": "En İyi Lokal / Ücretsiz",
   "wizard.pitInRing": "Ringde Kapıştır",
   "wizard.hide": "Gizle",
@@ -127,5 +127,6 @@
   "arena.speedSubtitle": "Seçili donanımda (veya kapalı modeller için bulut API hızında) gerçek zamanlı token akış hızı yarışı.",
   "arena.tokensPerDollar": "10$ ile Token",
   "arena.cheaperBy": "{x}x daha ucuz",
-  "arena.vsButton": "VS Ring"
+  "arena.vsButton": "VS Ring",
+  "wizard.cheapest": "En Ucuz"
 }
