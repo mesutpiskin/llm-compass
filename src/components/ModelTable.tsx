@@ -7,9 +7,15 @@ import {
   Image as ImageIcon,
   Mic,
   Lock,
+  Swords,
   Unlock,
 } from "lucide-react";
 import { useI18n } from "../i18n";
+import {
+  getCostAnalogy,
+  getFighterTitle,
+  getHardwareAnalogy,
+} from "../lib/eli5";
 import {
   getMinQ4MemoryGB,
   getSmallestFittingHardware,
@@ -29,10 +35,12 @@ export type SortDir = "asc" | "desc";
 interface ModelTableProps {
   models: ModelRecord[];
   domain: TaskDomain;
+  simpleMode: boolean;
   sortKey: SortKey;
   sortDir: SortDir;
   onSort: (key: SortKey) => void;
   onSelectModel: (model: ModelRecord) => void;
+  onChallengeModel: (model: ModelRecord) => void;
   compareIds: string[];
   onToggleCompare: (id: string) => void;
   hardwareProfiles: HardwareProfile[];
@@ -69,16 +77,18 @@ function scoreColor(score: number): string {
 export function ModelTable({
   models,
   domain,
+  simpleMode,
   sortKey,
   sortDir,
   onSort,
   onSelectModel,
+  onChallengeModel,
   compareIds,
   onToggleCompare,
   hardwareProfiles,
   onResetFilters,
 }: ModelTableProps) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
 
   const SortIndicator = ({ col }: { col: SortKey }) => {
     if (sortKey !== col) return null;
@@ -122,7 +132,9 @@ export function ModelTable({
                   <SortIndicator col="score" />
                 </button>
               </th>
-              <th className="hidden xl:table-cell px-3 py-2.5">{t("table.domains")}</th>
+              {!simpleMode && (
+                <th className="hidden xl:table-cell px-3 py-2.5">{t("table.domains")}</th>
+              )}
               <th className="px-3 py-2.5">
                 <button
                   type="button"
@@ -153,6 +165,7 @@ export function ModelTable({
                   <SortIndicator col="vram" />
                 </button>
               </th>
+              <th className="w-16 px-2 py-2.5 text-right">VS</th>
             </tr>
           </thead>
 
@@ -190,7 +203,7 @@ export function ModelTable({
                     </div>
                   </td>
 
-                  {/* Model Name, Provider, Access & Architecture */}
+                  {/* Model Name, Provider, Access & Architecture / Simple Nickname */}
                   <td className="px-3 py-3">
                     <div className="flex flex-col gap-1">
                       <div className="flex flex-wrap items-center gap-1.5">
@@ -212,21 +225,31 @@ export function ModelTable({
                           </span>
                         )}
                       </div>
-                      <div className="flex flex-wrap items-center gap-2 text-[11px] text-zinc-500 dark:text-zinc-400">
-                        <span className="font-mono">{formatArchitectureBadge(model)}</span>
-                        <span>·</span>
-                        <span>{model.license}</span>
-                      </div>
+                      {simpleMode ? (
+                        <div className="text-[11px] text-zinc-500 dark:text-zinc-400">
+                          <span className="font-medium text-sky-600 dark:text-sky-400">
+                            {getFighterTitle(model, locale)}
+                          </span>
+                          {" · "}
+                          <span className="line-clamp-1 inline">{model.summary.bestFor[0]}</span>
+                        </div>
+                      ) : (
+                        <div className="flex flex-wrap items-center gap-2 text-[11px] text-zinc-500 dark:text-zinc-400">
+                          <span className="font-mono">{formatArchitectureBadge(model)}</span>
+                          <span>·</span>
+                          <span>{model.license}</span>
+                        </div>
+                      )}
                     </div>
                   </td>
 
                   {/* Active Domain Score */}
-                  <td className="px-3 py-3 w-40">
+                  <td className="px-3 py-3 w-36">
                     <div className="flex items-center gap-2.5">
                       <span className="w-9 font-mono text-sm font-semibold text-zinc-900 dark:text-zinc-50 tabular">
                         {score > 0 ? score.toFixed(1) : "—"}
                       </span>
-                      <div className="h-2 w-20 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
+                      <div className="h-2 w-16 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
                         <div
                           className={`h-full rounded-full transition-all ${scoreColor(score)}`}
                           style={{ width: `${Math.min(100, Math.max(0, score))}%` }}
@@ -235,36 +258,49 @@ export function ModelTable({
                     </div>
                   </td>
 
-                  {/* Mini 4-domain matrix */}
-                  <td className="hidden xl:table-cell px-3 py-3">
-                    <div className="flex items-center gap-1.5 font-mono text-xs tabular">
-                      <span title="Coding" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                        {model.benchmarks.coding}
-                      </span>
-                      <span title="Reasoning" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                        {model.benchmarks.reasoning}
-                      </span>
-                      <span title="Finance" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                        {model.benchmarks.finance}
-                      </span>
-                      <span title="Video" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                        {model.benchmarks.video > 0 ? model.benchmarks.video : "—"}
-                      </span>
-                    </div>
-                  </td>
+                  {/* Mini 4-domain matrix (Geek mode) */}
+                  {!simpleMode && (
+                    <td className="hidden xl:table-cell px-3 py-3">
+                      <div className="flex items-center gap-1.5 font-mono text-xs tabular">
+                        <span title="Coding" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                          {model.benchmarks.coding}
+                        </span>
+                        <span title="Reasoning" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                          {model.benchmarks.reasoning}
+                        </span>
+                        <span title="Finance" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                          {model.benchmarks.finance}
+                        </span>
+                        <span title="Video" className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                          {model.benchmarks.video > 0 ? model.benchmarks.video : "—"}
+                        </span>
+                      </div>
+                    </td>
+                  )}
 
                   {/* Pricing */}
                   <td className="px-3 py-3">
-                    <div className="font-mono text-xs tabular">
-                      <div className="font-medium text-zinc-900 dark:text-zinc-100">
-                        {formatPrice(model.pricing.inputPer1M)}
-                        <span className="text-zinc-400"> / </span>
-                        {formatPrice(model.pricing.outputPer1M)}
+                    {simpleMode ? (
+                      <div className="text-xs">
+                        <div className="font-medium text-zinc-800 dark:text-zinc-200">
+                          {getCostAnalogy(model, locale)}
+                        </div>
+                        <div className="font-mono text-[11px] text-zinc-400 tabular">
+                          {formatPrice(model.pricing.inputPer1M)} / {formatPrice(model.pricing.outputPer1M)}
+                        </div>
                       </div>
-                      <div className="text-[11px] text-zinc-500 dark:text-zinc-400">
-                        {t("table.blended")}: {formatPrice(blended)}
+                    ) : (
+                      <div className="font-mono text-xs tabular">
+                        <div className="font-medium text-zinc-900 dark:text-zinc-100">
+                          {formatPrice(model.pricing.inputPer1M)}
+                          <span className="text-zinc-400"> / </span>
+                          {formatPrice(model.pricing.outputPer1M)}
+                        </div>
+                        <div className="text-[11px] text-zinc-500 dark:text-zinc-400">
+                          {t("table.blended")}: {formatPrice(blended)}
+                        </div>
                       </div>
-                    </div>
+                    )}
                   </td>
 
                   {/* Context & Modalities */}
@@ -283,7 +319,11 @@ export function ModelTable({
 
                   {/* Local Hardware Footprint */}
                   <td className="hidden sm:table-cell px-3 py-3">
-                    {model.openWeight && minVram ? (
+                    {simpleMode ? (
+                      <span className="text-xs text-zinc-700 dark:text-zinc-300">
+                        {getHardwareAnalogy(model, locale)}
+                      </span>
+                    ) : model.openWeight && minVram ? (
                       <div className="flex flex-col gap-0.5">
                         <span className="inline-flex items-center gap-1 font-mono text-xs font-medium text-emerald-700 dark:text-emerald-400 tabular">
                           <Cpu className="h-3 w-3" />
@@ -298,6 +338,21 @@ export function ModelTable({
                         {t("table.apiOnly")}
                       </span>
                     )}
+                  </td>
+
+                  {/* Quick VS Ring action */}
+                  <td
+                    className="px-2 py-3 text-right"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => onChallengeModel(model)}
+                      title={t("arena.vsButton")}
+                      className="inline-flex items-center gap-1 rounded-md border border-zinc-200 px-2 py-1 text-[11px] font-semibold text-zinc-600 transition-colors hover:border-sky-400 hover:bg-sky-50 hover:text-sky-600 dark:border-zinc-800 dark:text-zinc-400 dark:hover:border-sky-500 dark:hover:bg-sky-950/40 dark:hover:text-sky-400"
+                    >
+                      <Swords className="h-3 w-3" />
+                    </button>
                   </td>
                 </tr>
               );

@@ -2,10 +2,12 @@ import { useEffect, useMemo, useState } from "react";
 import catalogRaw from "./generated/catalog.json";
 import { I18nProvider, useI18n } from "./i18n";
 import { Header } from "./components/Header";
+import { QuickPicker } from "./components/QuickPicker";
 import { FilterBar, type AccessFilter } from "./components/FilterBar";
 import { ModelTable, type SortDir, type SortKey } from "./components/ModelTable";
 import { ModelDetailModal } from "./components/ModelDetailModal";
 import { CompareModal } from "./components/CompareModal";
+import { VersusArenaModal } from "./components/VersusArenaModal";
 import { fitsOnHardware, getMinQ4MemoryGB } from "./lib/hardwareEngine";
 import { getBlendedCostPer1M, getDomainScore } from "./lib/scoring";
 import type { CatalogData, ModelRecord, TaskDomain } from "./types";
@@ -20,6 +22,11 @@ function CompassApp() {
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
 
+  const [simpleMode, setSimpleMode] = useState(() => {
+    const saved = localStorage.getItem("llm-compass-simple");
+    return saved === "true";
+  });
+
   const [domain, setDomain] = useState<TaskDomain>("overall");
   const [access, setAccess] = useState<AccessFilter>("all");
   const [search, setSearch] = useState("");
@@ -29,11 +36,20 @@ function CompassApp() {
   const [selectedModel, setSelectedModel] = useState<ModelRecord | null>(null);
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [showCompare, setShowCompare] = useState(false);
+  const [arenaFighters, setArenaFighters] = useState<{
+    a?: ModelRecord | null;
+    b?: ModelRecord | null;
+  } | null>(null);
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", dark);
     localStorage.setItem("llm-compass-theme", dark ? "dark" : "light");
   }, [dark]);
+
+  const handleToggleSimple = (next: boolean) => {
+    setSimpleMode(next);
+    localStorage.setItem("llm-compass-simple", String(next));
+  };
 
   const selectedHardware = useMemo(
     () => catalog.hardwareProfiles.find((h) => h.id === hardwareId) ?? null,
@@ -121,6 +137,24 @@ function CompassApp() {
     [compareIds]
   );
 
+  const handleOpenCompare = () => {
+    if (compareModels.length === 2) {
+      setArenaFighters({ a: compareModels[0], b: compareModels[1] });
+    } else if (compareModels.length >= 3) {
+      setShowCompare(true);
+    }
+  };
+
+  const handleChallengeModel = (model: ModelRecord) => {
+    const rival =
+      catalog.models.find(
+        (m) => m.id !== model.id && m.id === "anthropic/claude-fable-5.2"
+      ) ??
+      catalog.models.find((m) => m.id !== model.id && m.id === "openai/gpt-6.3-astra") ??
+      catalog.models.find((m) => m.id !== model.id);
+    setArenaFighters({ a: model, b: rival ?? null });
+  };
+
   const resetFilters = () => {
     setAccess("all");
     setSearch("");
@@ -130,9 +164,23 @@ function CompassApp() {
 
   return (
     <div className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
-      <Header dark={dark} onToggleDark={() => setDark((d) => !d)} />
+      <Header
+        dark={dark}
+        onToggleDark={() => setDark((d) => !d)}
+        simpleMode={simpleMode}
+        onToggleSimpleMode={handleToggleSimple}
+        onOpenArena={() => setArenaFighters({})}
+      />
 
       <main className="mx-auto max-w-7xl space-y-5 px-4 py-6 sm:px-6">
+        <QuickPicker
+          models={catalog.models}
+          hardwareProfiles={catalog.hardwareProfiles}
+          simpleMode={simpleMode}
+          onSelectModel={setSelectedModel}
+          onOpenVersus={(a, b) => setArenaFighters({ a, b })}
+        />
+
         <FilterBar
           domain={domain}
           onDomainChange={handleDomainChange}
@@ -146,17 +194,19 @@ function CompassApp() {
           shownCount={filteredModels.length}
           totalCount={catalog.models.length}
           compareIds={compareIds}
-          onOpenCompare={() => setShowCompare(true)}
+          onOpenCompare={handleOpenCompare}
           onClearCompare={() => setCompareIds([])}
         />
 
         <ModelTable
           models={filteredModels}
           domain={domain}
+          simpleMode={simpleMode}
           sortKey={sortKey}
           sortDir={sortDir}
           onSort={handleSort}
           onSelectModel={setSelectedModel}
+          onChallengeModel={handleChallengeModel}
           compareIds={compareIds}
           onToggleCompare={handleToggleCompare}
           hardwareProfiles={catalog.hardwareProfiles}
@@ -191,6 +241,16 @@ function CompassApp() {
           harnesses={catalog.harnesses}
           hardwareProfiles={catalog.hardwareProfiles}
           onClose={() => setSelectedModel(null)}
+        />
+      )}
+
+      {arenaFighters && (
+        <VersusArenaModal
+          models={catalog.models}
+          hardwareProfiles={catalog.hardwareProfiles}
+          initialA={arenaFighters.a}
+          initialB={arenaFighters.b}
+          onClose={() => setArenaFighters(null)}
         />
       )}
 
